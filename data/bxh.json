@@ -1069,6 +1069,17 @@
                   },
                   {
                       "rank":  98,
+                      "ten":  "BachQuyen",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  109,
+                      "capNghe":  5,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "109"
+                  },
+                  {
+                      "rank":  99,
                       "ten":  "TrieuVan",
                       "nghe":  "Thương",
                       "phai":  "Trung lập",
@@ -1079,7 +1090,7 @@
                       "thanhTuu":  "109"
                   },
                   {
-                      "rank":  99,
+                      "rank":  100,
                       "ten":  "AMiLy",
                       "nghe":  "Đao",
                       "phai":  "Chính",
@@ -1087,17 +1098,6 @@
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "109"
-                  },
-                  {
-                      "rank":  100,
-                      "ten":  "BachQuyen",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Tà",
-                      "cap":  109,
-                      "capNghe":  5,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "109"
                   }
               ],
