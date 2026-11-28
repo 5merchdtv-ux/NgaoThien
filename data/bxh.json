@@ -940,11 +940,11 @@
                       "ten":  "BachQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  112,
+                      "cap":  113,
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "112"
+                      "thanhTuu":  "113"
                   },
                   {
                       "rank":  87,
@@ -1014,6 +1014,17 @@
                   },
                   {
                       "rank":  93,
+                      "ten":  "HackQuyen",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  111,
+                      "capNghe":  5,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "111"
+                  },
+                  {
+                      "rank":  94,
                       "ten":  "DaizenZ2",
                       "nghe":  "Tử Hào",
                       "phai":  "Chính",
@@ -1024,7 +1035,7 @@
                       "thanhTuu":  "111"
                   },
                   {
-                      "rank":  94,
+                      "rank":  95,
                       "ten":  "DaMayConCho",
                       "nghe":  "Ninja",
                       "phai":  "Trung lập",
@@ -1032,17 +1043,6 @@
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "111"
-                  },
-                  {
-                      "rank":  95,
-                      "ten":  "HackQuyen",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Tà",
-                      "cap":  111,
-                      "capNghe":  5,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "111"
                   },
                   {
@@ -2083,6 +2083,17 @@
                },
                {
                    "rank":  90,
+                   "ten":  "BachQuyen",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  113,
+                   "capNghe":  5,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  91,
                    "ten":  "JiZo",
                    "nghe":  "Đao",
                    "phai":  "Trung lập",
@@ -2090,17 +2101,6 @@
                    "capNghe":  6,
                    "trungSinh":  0,
                    "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  91,
-                   "ten":  "BachQuyen",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  112,
-                   "capNghe":  5,
-                   "trungSinh":  0,
-                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
