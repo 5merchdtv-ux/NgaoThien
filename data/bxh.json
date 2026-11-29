@@ -431,9 +431,9 @@
                   },
                   {
                       "rank":  40,
-                      "ten":  "BlackBoy",
-                      "nghe":  "Đao",
-                      "phai":  "Tà",
+                      "ten":  "NaNa",
+                      "nghe":  "Đại phu",
+                      "phai":  "Chính",
                       "cap":  138,
                       "capNghe":  8,
                       "trungSinh":  0,
@@ -442,9 +442,9 @@
                   },
                   {
                       "rank":  41,
-                      "ten":  "NaNa",
-                      "nghe":  "Đại phu",
-                      "phai":  "Chính",
+                      "ten":  "BlackBoy",
+                      "nghe":  "Đao",
+                      "phai":  "Tà",
                       "cap":  138,
                       "capNghe":  8,
                       "trungSinh":  0,
@@ -673,17 +673,6 @@
                   },
                   {
                       "rank":  62,
-                      "ten":  "00000",
-                      "nghe":  "Hàn Bảo Quân",
-                      "phai":  "Trung lập",
-                      "cap":  120,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "120"
-                  },
-                  {
-                      "rank":  63,
                       "ten":  "HackQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -694,7 +683,7 @@
                       "thanhTuu":  "120"
                   },
                   {
-                      "rank":  64,
+                      "rank":  63,
                       "ten":  "BachQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -702,6 +691,17 @@
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "120"
+                  },
+                  {
+                      "rank":  64,
+                      "ten":  "00000",
+                      "nghe":  "Hàn Bảo Quân",
+                      "phai":  "Trung lập",
+                      "cap":  120,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "120"
                   },
                   {
