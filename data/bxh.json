@@ -772,17 +772,6 @@
                   },
                   {
                       "rank":  71,
-                      "ten":  "TestDP",
-                      "nghe":  "Đại phu",
-                      "phai":  "Trung lập",
-                      "cap":  116,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "116"
-                  },
-                  {
-                      "rank":  72,
                       "ten":  "BachQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -793,7 +782,7 @@
                       "thanhTuu":  "116"
                   },
                   {
-                      "rank":  73,
+                      "rank":  72,
                       "ten":  "HackQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -801,6 +790,17 @@
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "116"
+                  },
+                  {
+                      "rank":  73,
+                      "ten":  "TestDP",
+                      "nghe":  "Đại phu",
+                      "phai":  "Trung lập",
+                      "cap":  116,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "116"
                   },
                   {
