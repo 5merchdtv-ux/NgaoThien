@@ -409,9 +409,9 @@
                   },
                   {
                       "rank":  38,
-                      "ten":  "BuffFree",
+                      "ten":  "NaNa",
                       "nghe":  "Đại phu",
-                      "phai":  "Tà",
+                      "phai":  "Chính",
                       "cap":  138,
                       "capNghe":  8,
                       "trungSinh":  0,
@@ -420,9 +420,9 @@
                   },
                   {
                       "rank":  39,
-                      "ten":  "NaNa",
+                      "ten":  "BuffFree",
                       "nghe":  "Đại phu",
-                      "phai":  "Chính",
+                      "phai":  "Tà",
                       "cap":  138,
                       "capNghe":  8,
                       "trungSinh":  0,
@@ -756,7 +756,7 @@
                       "cap":  117,
                       "capNghe":  6,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "117"
                   },
                   {
@@ -767,7 +767,7 @@
                       "cap":  117,
                       "capNghe":  6,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "117"
                   },
                   {
@@ -1924,7 +1924,7 @@
                    "cap":  117,
                    "capNghe":  6,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "30000"
                },
                {
@@ -1935,7 +1935,7 @@
                    "cap":  117,
                    "capNghe":  6,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
