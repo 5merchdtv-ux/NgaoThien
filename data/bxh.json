@@ -195,7 +195,7 @@
                       "cap":  147,
                       "capNghe":  10,
                       "trungSinh":  1,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "147"
                   },
                   {
@@ -1111,7 +1111,7 @@
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
-                   "thanhTuu":  "1840600"
+                   "thanhTuu":  "1848100"
                },
                {
                    "rank":  2,
@@ -1122,10 +1122,21 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "1337300"
+                   "thanhTuu":  "1354600"
                },
                {
                    "rank":  3,
+                   "ten":  "GaChoi2",
+                   "nghe":  "Cung",
+                   "phai":  "Tà",
+                   "cap":  152,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "734900"
+               },
+               {
+                   "rank":  4,
                    "ten":  "SatThan",
                    "nghe":  "Đại phu",
                    "phai":  "Chính",
@@ -1134,17 +1145,6 @@
                    "trungSinh":  2,
                    "online":  true,
                    "thanhTuu":  "729908"
-               },
-               {
-                   "rank":  4,
-                   "ten":  "GaChoi2",
-                   "nghe":  "Cung",
-                   "phai":  "Tà",
-                   "cap":  152,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "709900"
                },
                {
                    "rank":  5,
@@ -1177,7 +1177,7 @@
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
-                   "thanhTuu":  "280500"
+                   "thanhTuu":  "314000"
                },
                {
                    "rank":  8,
@@ -1231,8 +1231,8 @@
                    "cap":  147,
                    "capNghe":  10,
                    "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "120000"
+                   "online":  false,
+                   "thanhTuu":  "135500"
                },
                {
                    "rank":  13,
