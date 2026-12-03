@@ -511,11 +511,11 @@
                       "ten":  "BachQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  134,
+                      "cap":  135,
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "134"
+                      "thanhTuu":  "135"
                   },
                   {
                       "rank":  48,
@@ -1632,6 +1632,17 @@
                },
                {
                    "rank":  49,
+                   "ten":  "BachQuyen",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  135,
+                   "capNghe":  8,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  50,
                    "ten":  "Carlsberg",
                    "nghe":  "Thần Nữ",
                    "phai":  "Trung lập",
@@ -1642,7 +1653,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  50,
+                   "rank":  51,
                    "ten":  "HackQuyen",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
@@ -1653,7 +1664,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  51,
+                   "rank":  52,
                    "ten":  "Telegram",
                    "nghe":  "Đại phu",
                    "phai":  "Trung lập",
@@ -1661,17 +1672,6 @@
                    "capNghe":  8,
                    "trungSinh":  0,
                    "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  52,
-                   "ten":  "BachQuyen",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  134,
-                   "capNghe":  8,
-                   "trungSinh":  0,
-                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
