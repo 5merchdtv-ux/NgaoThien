@@ -74,7 +74,7 @@
                       "cap":  153,
                       "capNghe":  10,
                       "trungSinh":  1,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "153"
                   },
                   {
@@ -1111,7 +1111,7 @@
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
-                   "thanhTuu":  "2012200"
+                   "thanhTuu":  "2002200"
                },
                {
                    "rank":  2,
@@ -1132,8 +1132,8 @@
                    "cap":  153,
                    "capNghe":  10,
                    "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "959500"
+                   "online":  false,
+                   "thanhTuu":  "983500"
                },
                {
                    "rank":  4,
@@ -1177,7 +1177,7 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "589500"
+                   "thanhTuu":  "579500"
                },
                {
                    "rank":  8,
@@ -1258,17 +1258,6 @@
                },
                {
                    "rank":  15,
-                   "ten":  "AnhNongDan",
-                   "nghe":  "Đại phu",
-                   "phai":  "Chính",
-                   "cap":  152,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "84000"
-               },
-               {
-                   "rank":  16,
                    "ten":  "TraiAnChoi",
                    "nghe":  "Đàm Hoa Liên",
                    "phai":  "Chính",
@@ -1277,6 +1266,17 @@
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "82000"
+               },
+               {
+                   "rank":  16,
+                   "ten":  "AnhNongDan",
+                   "nghe":  "Đại phu",
+                   "phai":  "Chính",
+                   "cap":  152,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "74000"
                },
                {
                    "rank":  17,
