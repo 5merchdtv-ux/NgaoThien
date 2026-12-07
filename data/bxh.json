@@ -1225,6 +1225,17 @@
                },
                {
                    "rank":  12,
+                   "ten":  "MayKhau",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  148,
+                   "capNghe":  9,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "124000"
+               },
+               {
+                   "rank":  13,
                    "ten":  "GaChoi1",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
@@ -1235,7 +1246,7 @@
                    "thanhTuu":  "101600"
                },
                {
-                   "rank":  13,
+                   "rank":  14,
                    "ten":  "NgaoThien",
                    "nghe":  "Ninja",
                    "phai":  "Trung lập",
@@ -1246,7 +1257,7 @@
                    "thanhTuu":  "100500"
                },
                {
-                   "rank":  14,
+                   "rank":  15,
                    "ten":  "TieuLong",
                    "nghe":  "Tử Hào",
                    "phai":  "Tà",
@@ -1257,7 +1268,7 @@
                    "thanhTuu":  "100000"
                },
                {
-                   "rank":  15,
+                   "rank":  16,
                    "ten":  "TraiAnChoi",
                    "nghe":  "Đàm Hoa Liên",
                    "phai":  "Chính",
@@ -1268,7 +1279,7 @@
                    "thanhTuu":  "82000"
                },
                {
-                   "rank":  16,
+                   "rank":  17,
                    "ten":  "AnhNongDan",
                    "nghe":  "Đại phu",
                    "phai":  "Chính",
@@ -1279,7 +1290,7 @@
                    "thanhTuu":  "74000"
                },
                {
-                   "rank":  17,
+                   "rank":  18,
                    "ten":  "SonGoKu",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1290,7 +1301,7 @@
                    "thanhTuu":  "70000"
                },
                {
-                   "rank":  18,
+                   "rank":  19,
                    "ten":  "HaHaHa",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1299,17 +1310,6 @@
                    "trungSinh":  0,
                    "online":  false,
                    "thanhTuu":  "45500"
-               },
-               {
-                   "rank":  19,
-                   "ten":  "MayKhau",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  148,
-                   "capNghe":  9,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "44000"
                },
                {
                    "rank":  20,
