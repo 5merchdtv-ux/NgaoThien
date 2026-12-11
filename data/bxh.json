@@ -74,7 +74,7 @@
                       "cap":  154,
                       "capNghe":  10,
                       "trungSinh":  1,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "154"
                   },
                   {
@@ -211,9 +211,9 @@
                   },
                   {
                       "rank":  20,
-                      "ten":  "TuLanh",
-                      "nghe":  "Ninja",
-                      "phai":  "Tà",
+                      "ten":  "SatVun",
+                      "nghe":  "Cung",
+                      "phai":  "Chính",
                       "cap":  148,
                       "capNghe":  9,
                       "trungSinh":  0,
@@ -222,9 +222,9 @@
                   },
                   {
                       "rank":  21,
-                      "ten":  "SatVun",
-                      "nghe":  "Cung",
-                      "phai":  "Chính",
+                      "ten":  "TuLanh",
+                      "nghe":  "Ninja",
+                      "phai":  "Tà",
                       "cap":  148,
                       "capNghe":  9,
                       "trungSinh":  0,
@@ -1143,7 +1143,7 @@
                    "cap":  154,
                    "capNghe":  10,
                    "trungSinh":  1,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "1010300"
                },
                {
