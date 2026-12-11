@@ -90,17 +90,6 @@
                   },
                   {
                       "rank":  9,
-                      "ten":  "taolao3",
-                      "nghe":  "Thần Nữ",
-                      "phai":  "Chính",
-                      "cap":  153,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "153"
-                  },
-                  {
-                      "rank":  10,
                       "ten":  "AnhNongDan",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
@@ -108,6 +97,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "153"
+                  },
+                  {
+                      "rank":  10,
+                      "ten":  "taolao3",
+                      "nghe":  "Thần Nữ",
+                      "phai":  "Chính",
+                      "cap":  153,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "153"
                   },
                   {
@@ -126,11 +126,11 @@
                       "ten":  "GaChoi4",
                       "nghe":  "Thần Nữ",
                       "phai":  "Tà",
-                      "cap":  152,
+                      "cap":  153,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "152"
+                      "thanhTuu":  "153"
                   },
                   {
                       "rank":  13,
@@ -1346,6 +1346,17 @@
                },
                {
                    "rank":  23,
+                   "ten":  "GaChoi4",
+                   "nghe":  "Thần Nữ",
+                   "phai":  "Tà",
+                   "cap":  153,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  24,
                    "ten":  "taolao3",
                    "nghe":  "Thần Nữ",
                    "phai":  "Chính",
@@ -1356,7 +1367,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  24,
+                   "rank":  25,
                    "ten":  "cafe0",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
@@ -1364,17 +1375,6 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  25,
-                   "ten":  "GaChoi4",
-                   "nghe":  "Thần Nữ",
-                   "phai":  "Tà",
-                   "cap":  152,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
