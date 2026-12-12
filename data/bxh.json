@@ -1080,17 +1080,6 @@
                   },
                   {
                       "rank":  99,
-                      "ten":  "OMen",
-                      "nghe":  "Đao",
-                      "phai":  "Trung lập",
-                      "cap":  110,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "110"
-                  },
-                  {
-                      "rank":  100,
                       "ten":  "hbqhbq",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -1098,6 +1087,17 @@
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "110"
+                  },
+                  {
+                      "rank":  100,
+                      "ten":  "OMen",
+                      "nghe":  "Đao",
+                      "phai":  "Trung lập",
+                      "cap":  110,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "110"
                   }
               ],
