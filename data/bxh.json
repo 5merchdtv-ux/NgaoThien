@@ -673,17 +673,6 @@
                   },
                   {
                       "rank":  62,
-                      "ten":  "cafe1",
-                      "nghe":  "Đao",
-                      "phai":  "Chính",
-                      "cap":  125,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "125"
-                  },
-                  {
-                      "rank":  63,
                       "ten":  "mink",
                       "nghe":  "Cung",
                       "phai":  "Tà",
@@ -691,6 +680,17 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "125"
+                  },
+                  {
+                      "rank":  63,
+                      "ten":  "cafe1",
+                      "nghe":  "Đao",
+                      "phai":  "Chính",
+                      "cap":  125,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "125"
                   },
                   {
@@ -1017,25 +1017,14 @@
                       "ten":  "zZzKisszZz",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
-                      "cap":  113,
+                      "cap":  114,
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "113"
+                      "thanhTuu":  "114"
                   },
                   {
                       "rank":  94,
-                      "ten":  "JiZo",
-                      "nghe":  "Đao",
-                      "phai":  "Trung lập",
-                      "cap":  113,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "113"
-                  },
-                  {
-                      "rank":  95,
                       "ten":  "zZzBynzZz",
                       "nghe":  "Đao",
                       "phai":  "Chính",
@@ -1043,6 +1032,17 @@
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "113"
+                  },
+                  {
+                      "rank":  95,
+                      "ten":  "JiZo",
+                      "nghe":  "Đao",
+                      "phai":  "Trung lập",
+                      "cap":  113,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "113"
                   },
                   {
@@ -2149,6 +2149,17 @@
                },
                {
                    "rank":  96,
+                   "ten":  "zZzKisszZz",
+                   "nghe":  "Kiếm",
+                   "phai":  "Chính",
+                   "cap":  114,
+                   "capNghe":  5,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  97,
                    "ten":  "JiZo",
                    "nghe":  "Đao",
                    "phai":  "Trung lập",
@@ -2159,20 +2170,9 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  97,
+                   "rank":  98,
                    "ten":  "zZzBynzZz",
                    "nghe":  "Đao",
-                   "phai":  "Chính",
-                   "cap":  113,
-                   "capNghe":  5,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  98,
-                   "ten":  "zZzKisszZz",
-                   "nghe":  "Kiếm",
                    "phai":  "Chính",
                    "cap":  113,
                    "capNghe":  5,
