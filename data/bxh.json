@@ -973,25 +973,14 @@
                       "ten":  "mink",
                       "nghe":  "Cung",
                       "phai":  "Tà",
-                      "cap":  113,
+                      "cap":  114,
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "113"
+                      "thanhTuu":  "114"
                   },
                   {
                       "rank":  90,
-                      "ten":  "JiZo",
-                      "nghe":  "Đao",
-                      "phai":  "Trung lập",
-                      "cap":  113,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "113"
-                  },
-                  {
-                      "rank":  91,
                       "ten":  "mink3",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
@@ -1002,7 +991,7 @@
                       "thanhTuu":  "113"
                   },
                   {
-                      "rank":  92,
+                      "rank":  91,
                       "ten":  "mink2",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
@@ -1010,6 +999,17 @@
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "113"
+                  },
+                  {
+                      "rank":  92,
+                      "ten":  "JiZo",
+                      "nghe":  "Đao",
+                      "phai":  "Trung lập",
+                      "cap":  113,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "113"
                   },
                   {
@@ -2094,6 +2094,17 @@
                },
                {
                    "rank":  91,
+                   "ten":  "mink",
+                   "nghe":  "Cung",
+                   "phai":  "Tà",
+                   "cap":  114,
+                   "capNghe":  6,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  92,
                    "ten":  "ThuongXinh",
                    "nghe":  "Thương",
                    "phai":  "Chính",
@@ -2104,7 +2115,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  92,
+                   "rank":  93,
                    "ten":  "JiZo",
                    "nghe":  "Đao",
                    "phai":  "Trung lập",
@@ -2112,17 +2123,6 @@
                    "capNghe":  6,
                    "trungSinh":  0,
                    "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  93,
-                   "ten":  "mink",
-                   "nghe":  "Cung",
-                   "phai":  "Tà",
-                   "cap":  113,
-                   "capNghe":  6,
-                   "trungSinh":  0,
-                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
