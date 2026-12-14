@@ -629,6 +629,17 @@
                   },
                   {
                       "rank":  58,
+                      "ten":  "zZzKisszZz",
+                      "nghe":  "Kiếm",
+                      "phai":  "Chính",
+                      "cap":  129,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "129"
+                  },
+                  {
+                      "rank":  59,
                       "ten":  "NeverDonate",
                       "nghe":  "Thương",
                       "phai":  "Trung lập",
@@ -636,17 +647,6 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "128"
-                  },
-                  {
-                      "rank":  59,
-                      "ten":  "zZzKisszZz",
-                      "nghe":  "Kiếm",
-                      "phai":  "Chính",
-                      "cap":  128,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "128"
                   },
                   {
@@ -1069,28 +1069,6 @@
                   },
                   {
                       "rank":  98,
-                      "ten":  "Takeru",
-                      "nghe":  "Đao",
-                      "phai":  "Trung lập",
-                      "cap":  112,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "112"
-                  },
-                  {
-                      "rank":  99,
-                      "ten":  "LeviAckerman",
-                      "nghe":  "Thương",
-                      "phai":  "Trung lập",
-                      "cap":  112,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "112"
-                  },
-                  {
-                      "rank":  100,
                       "ten":  "zZzKissszZz",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
@@ -1098,6 +1076,28 @@
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "112"
+                  },
+                  {
+                      "rank":  99,
+                      "ten":  "zZzBinzZz",
+                      "nghe":  "Đao",
+                      "phai":  "Chính",
+                      "cap":  112,
+                      "capNghe":  5,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "112"
+                  },
+                  {
+                      "rank":  100,
+                      "ten":  "Takeru",
+                      "nghe":  "Đao",
+                      "phai":  "Trung lập",
+                      "cap":  112,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "112"
                   }
               ],
@@ -1239,7 +1239,7 @@
                    "ten":  "zZzKisszZz",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
-                   "cap":  128,
+                   "cap":  129,
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  true,
