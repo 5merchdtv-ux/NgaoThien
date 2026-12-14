@@ -723,11 +723,22 @@
                       "cap":  120,
                       "capNghe":  6,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "120"
                   },
                   {
                       "rank":  67,
+                      "ten":  "zZzKisszZz",
+                      "nghe":  "Kiếm",
+                      "phai":  "Chính",
+                      "cap":  120,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
+                      "thanhTuu":  "120"
+                  },
+                  {
+                      "rank":  68,
                       "ten":  "000000",
                       "nghe":  "Đao",
                       "phai":  "Trung lập",
@@ -735,17 +746,6 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "120"
-                  },
-                  {
-                      "rank":  68,
-                      "ten":  "zZzKisszZz",
-                      "nghe":  "Kiếm",
-                      "phai":  "Chính",
-                      "cap":  120,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "120"
                   },
                   {
@@ -1913,7 +1913,7 @@
                    "cap":  120,
                    "capNghe":  6,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "30000"
                },
                {
@@ -1924,7 +1924,7 @@
                    "cap":  120,
                    "capNghe":  6,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "30000"
                },
                {
