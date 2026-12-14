@@ -19,7 +19,7 @@
                       "cap":  156,
                       "capNghe":  10,
                       "trungSinh":  2,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "156"
                   },
                   {
@@ -1111,7 +1111,7 @@
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
-                   "thanhTuu":  "3115200"
+                   "thanhTuu":  "3127700"
                },
                {
                    "rank":  2,
@@ -1121,7 +1121,7 @@
                    "cap":  156,
                    "capNghe":  10,
                    "trungSinh":  2,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "1689908"
                },
                {
@@ -1133,7 +1133,7 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "1606200"
+                   "thanhTuu":  "1618500"
                },
                {
                    "rank":  4,
@@ -1188,7 +1188,7 @@
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
-                   "thanhTuu":  "469100"
+                   "thanhTuu":  "480100"
                },
                {
                    "rank":  9,
@@ -1324,6 +1324,17 @@
                },
                {
                    "rank":  21,
+                   "ten":  "mink",
+                   "nghe":  "Cung",
+                   "phai":  "Tà",
+                   "cap":  129,
+                   "capNghe":  7,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "37500"
+               },
+               {
+                   "rank":  22,
                    "ten":  "coffeesua",
                    "nghe":  "Ninja",
                    "phai":  "Chính",
@@ -1334,7 +1345,7 @@
                    "thanhTuu":  "37500"
                },
                {
-                   "rank":  22,
+                   "rank":  23,
                    "ten":  "AMiLy",
                    "nghe":  "Đao",
                    "phai":  "Chính",
@@ -1343,17 +1354,6 @@
                    "trungSinh":  0,
                    "online":  false,
                    "thanhTuu":  "33000"
-               },
-               {
-                   "rank":  23,
-                   "ten":  "mink",
-                   "nghe":  "Cung",
-                   "phai":  "Tà",
-                   "cap":  129,
-                   "capNghe":  7,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30500"
                },
                {
                    "rank":  24,
