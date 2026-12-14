@@ -250,7 +250,7 @@
                       "cap":  149,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "149"
                   },
                   {
@@ -596,8 +596,8 @@
                   },
                   {
                       "rank":  55,
-                      "ten":  "mink1",
-                      "nghe":  "Đại phu",
+                      "ten":  "mink",
+                      "nghe":  "Cung",
                       "phai":  "Tà",
                       "cap":  129,
                       "capNghe":  7,
@@ -607,8 +607,8 @@
                   },
                   {
                       "rank":  56,
-                      "ten":  "mink",
-                      "nghe":  "Cung",
+                      "ten":  "mink1",
+                      "nghe":  "Đại phu",
                       "phai":  "Tà",
                       "cap":  129,
                       "capNghe":  7,
@@ -1187,7 +1187,7 @@
                    "cap":  149,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "480100"
                },
                {
