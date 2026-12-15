@@ -635,7 +635,7 @@
                       "cap":  130,
                       "capNghe":  12,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "130"
                   },
                   {
@@ -651,17 +651,6 @@
                   },
                   {
                       "rank":  60,
-                      "ten":  "NeverDonate",
-                      "nghe":  "Thương",
-                      "phai":  "Trung lập",
-                      "cap":  128,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "128"
-                  },
-                  {
-                      "rank":  61,
                       "ten":  "hbqhbq",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -669,6 +658,17 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "128"
+                  },
+                  {
+                      "rank":  61,
+                      "ten":  "NeverDonate",
+                      "nghe":  "Thương",
+                      "phai":  "Trung lập",
+                      "cap":  128,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "128"
                   },
                   {
@@ -1770,7 +1770,7 @@
                    "cap":  130,
                    "capNghe":  12,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
