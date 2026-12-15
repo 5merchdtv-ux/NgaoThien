@@ -635,7 +635,7 @@
                       "cap":  130,
                       "capNghe":  12,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "130"
                   },
                   {
@@ -750,28 +750,6 @@
                   },
                   {
                       "rank":  69,
-                      "ten":  "cafe222",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Trung lập",
-                      "cap":  120,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  true,
-                      "thanhTuu":  "120"
-                  },
-                  {
-                      "rank":  70,
-                      "ten":  "cafe111",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Chính",
-                      "cap":  120,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  true,
-                      "thanhTuu":  "120"
-                  },
-                  {
-                      "rank":  71,
                       "ten":  "zZzBinzZz",
                       "nghe":  "Đao",
                       "phai":  "Chính",
@@ -782,9 +760,31 @@
                       "thanhTuu":  "120"
                   },
                   {
-                      "rank":  72,
+                      "rank":  70,
                       "ten":  "zZzKissszZz",
                       "nghe":  "Đại phu",
+                      "phai":  "Chính",
+                      "cap":  120,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "120"
+                  },
+                  {
+                      "rank":  71,
+                      "ten":  "cafe222",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Trung lập",
+                      "cap":  120,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "120"
+                  },
+                  {
+                      "rank":  72,
+                      "ten":  "cafe111",
+                      "nghe":  "Quyền sư",
                       "phai":  "Chính",
                       "cap":  120,
                       "capNghe":  6,
@@ -1781,7 +1781,7 @@
                    "cap":  130,
                    "capNghe":  12,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
