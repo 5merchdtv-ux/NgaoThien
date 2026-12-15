@@ -533,11 +533,11 @@
                       "ten":  "zZzKisszZz",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
-                      "cap":  131,
+                      "cap":  132,
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "131"
+                      "thanhTuu":  "132"
                   },
                   {
                       "rank":  50,
@@ -624,7 +624,7 @@
                       "cap":  130,
                       "capNghe":  12,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "130"
                   },
                   {
@@ -1003,17 +1003,6 @@
                   },
                   {
                       "rank":  92,
-                      "ten":  "JiZin",
-                      "nghe":  "Thần Nữ",
-                      "phai":  "Chính",
-                      "cap":  114,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "114"
-                  },
-                  {
-                      "rank":  93,
                       "ten":  "zZzKissszZz",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
@@ -1021,6 +1010,17 @@
                       "capNghe":  5,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "114"
+                  },
+                  {
+                      "rank":  93,
+                      "ten":  "JiZin",
+                      "nghe":  "Thần Nữ",
+                      "phai":  "Chính",
+                      "cap":  114,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "114"
                   },
                   {
@@ -1239,7 +1239,7 @@
                    "ten":  "zZzKisszZz",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
-                   "cap":  131,
+                   "cap":  132,
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  true,
@@ -1770,7 +1770,7 @@
                    "cap":  130,
                    "capNghe":  12,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
