@@ -74,7 +74,7 @@
                       "cap":  144,
                       "capNghe":  10,
                       "trungSinh":  2,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "144"
                   },
                   {
@@ -96,7 +96,7 @@
                       "cap":  144,
                       "capNghe":  10,
                       "trungSinh":  2,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "144"
                   },
                   {
@@ -555,11 +555,11 @@
                       "ten":  "mink3",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
-                      "cap":  132,
+                      "cap":  133,
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "132"
+                      "thanhTuu":  "133"
                   },
                   {
                       "rank":  52,
@@ -1253,7 +1253,7 @@
                    "cap":  144,
                    "capNghe":  10,
                    "trungSinh":  2,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "107500"
                },
                {
@@ -1275,7 +1275,7 @@
                    "cap":  144,
                    "capNghe":  10,
                    "trungSinh":  2,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "102000"
                },
                {
@@ -1709,10 +1709,10 @@
                },
                {
                    "rank":  56,
-                   "ten":  "mink2",
+                   "ten":  "mink3",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
-                   "cap":  132,
+                   "cap":  133,
                    "capNghe":  8,
                    "trungSinh":  0,
                    "online":  true,
@@ -1720,7 +1720,7 @@
                },
                {
                    "rank":  57,
-                   "ten":  "mink3",
+                   "ten":  "mink2",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
                    "cap":  132,
