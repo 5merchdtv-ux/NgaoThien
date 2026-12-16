@@ -228,7 +228,7 @@
                       "cap":  150,
                       "capNghe":  10,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "150"
                   },
                   {
@@ -720,22 +720,22 @@
                       "ten":  "zZzBinzZz",
                       "nghe":  "Đao",
                       "phai":  "Chính",
-                      "cap":  124,
+                      "cap":  125,
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "124"
+                      "thanhTuu":  "125"
                   },
                   {
                       "rank":  67,
                       "ten":  "zZzKissszZz",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
-                      "cap":  124,
+                      "cap":  125,
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "124"
+                      "thanhTuu":  "125"
                   },
                   {
                       "rank":  68,
@@ -1352,7 +1352,7 @@
                    "cap":  150,
                    "capNghe":  10,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "37500"
                },
                {
@@ -1863,6 +1863,28 @@
                },
                {
                    "rank":  70,
+                   "ten":  "zZzBinzZz",
+                   "nghe":  "Đao",
+                   "phai":  "Chính",
+                   "cap":  125,
+                   "capNghe":  6,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  71,
+                   "ten":  "zZzKissszZz",
+                   "nghe":  "Đại phu",
+                   "phai":  "Chính",
+                   "cap":  125,
+                   "capNghe":  6,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  72,
                    "ten":  "August",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1873,7 +1895,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  71,
+                   "rank":  73,
                    "ten":  "September",
                    "nghe":  "Đao",
                    "phai":  "Trung lập",
@@ -1881,28 +1903,6 @@
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  72,
-                   "ten":  "zZzBinzZz",
-                   "nghe":  "Đao",
-                   "phai":  "Chính",
-                   "cap":  124,
-                   "capNghe":  6,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  73,
-                   "ten":  "zZzKissszZz",
-                   "nghe":  "Đại phu",
-                   "phai":  "Chính",
-                   "cap":  124,
-                   "capNghe":  6,
-                   "trungSinh":  0,
-                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
