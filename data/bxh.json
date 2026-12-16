@@ -646,7 +646,7 @@
                       "cap":  130,
                       "capNghe":  12,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "130"
                   },
                   {
@@ -706,17 +706,6 @@
                   },
                   {
                       "rank":  65,
-                      "ten":  "cafe1",
-                      "nghe":  "Đao",
-                      "phai":  "Chính",
-                      "cap":  125,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "125"
-                  },
-                  {
-                      "rank":  66,
                       "ten":  "zZzBinzZz",
                       "nghe":  "Đao",
                       "phai":  "Chính",
@@ -727,7 +716,7 @@
                       "thanhTuu":  "125"
                   },
                   {
-                      "rank":  67,
+                      "rank":  66,
                       "ten":  "zZzKissszZz",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
@@ -735,6 +724,17 @@
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "125"
+                  },
+                  {
+                      "rank":  67,
+                      "ten":  "cafe1",
+                      "nghe":  "Đao",
+                      "phai":  "Chính",
+                      "cap":  125,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "125"
                   },
                   {
@@ -1792,7 +1792,7 @@
                    "cap":  130,
                    "capNghe":  12,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
