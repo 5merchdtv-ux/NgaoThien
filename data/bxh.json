@@ -316,7 +316,7 @@
                       "cap":  146,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "146"
                   },
                   {
@@ -338,7 +338,7 @@
                       "cap":  144,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "144"
                   },
                   {
@@ -646,7 +646,7 @@
                       "cap":  130,
                       "capNghe":  12,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "130"
                   },
                   {
@@ -1133,7 +1133,7 @@
                    "capNghe":  11,
                    "trungSinh":  3,
                    "online":  true,
-                   "thanhTuu":  "1590058"
+                   "thanhTuu":  "1670058"
                },
                {
                    "rank":  4,
@@ -1236,6 +1236,28 @@
                },
                {
                    "rank":  13,
+                   "ten":  "zZzKisszZz",
+                   "nghe":  "Kiếm",
+                   "phai":  "Chính",
+                   "cap":  144,
+                   "capNghe":  9,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "150000"
+               },
+               {
+                   "rank":  14,
+                   "ten":  "mink",
+                   "nghe":  "Cung",
+                   "phai":  "Tà",
+                   "cap":  138,
+                   "capNghe":  8,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "131700"
+               },
+               {
+                   "rank":  15,
                    "ten":  "LongNhi",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Chính",
@@ -1244,28 +1266,6 @@
                    "trungSinh":  0,
                    "online":  true,
                    "thanhTuu":  "130000"
-               },
-               {
-                   "rank":  14,
-                   "ten":  "zZzKisszZz",
-                   "nghe":  "Kiếm",
-                   "phai":  "Chính",
-                   "cap":  144,
-                   "capNghe":  9,
-                   "trungSinh":  0,
-                   "online":  false,
-                   "thanhTuu":  "130000"
-               },
-               {
-                   "rank":  15,
-                   "ten":  "mink",
-                   "nghe":  "Cung",
-                   "phai":  "Tà",
-                   "cap":  138,
-                   "capNghe":  8,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "111700"
                },
                {
                    "rank":  16,
@@ -1517,7 +1517,7 @@
                    "cap":  146,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
@@ -1792,7 +1792,7 @@
                    "cap":  130,
                    "capNghe":  12,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
