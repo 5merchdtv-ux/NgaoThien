@@ -349,7 +349,7 @@
                       "cap":  141,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "141"
                   },
                   {
@@ -508,8 +508,8 @@
                   },
                   {
                       "rank":  47,
-                      "ten":  "HackQuyen",
-                      "nghe":  "Quyền sư",
+                      "ten":  "mink",
+                      "nghe":  "Cung",
                       "phai":  "Tà",
                       "cap":  137,
                       "capNghe":  8,
@@ -519,8 +519,8 @@
                   },
                   {
                       "rank":  48,
-                      "ten":  "mink",
-                      "nghe":  "Cung",
+                      "ten":  "HackQuyen",
+                      "nghe":  "Quyền sư",
                       "phai":  "Tà",
                       "cap":  137,
                       "capNghe":  8,
@@ -1572,7 +1572,7 @@
                    "cap":  141,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "30000"
                },
                {
