@@ -16,11 +16,11 @@
                       "ten":  "SatThan",
                       "nghe":  "Cầm sư",
                       "phai":  "Chính",
-                      "cap":  143,
+                      "cap":  144,
                       "capNghe":  11,
                       "trungSinh":  3,
                       "online":  true,
-                      "thanhTuu":  "143"
+                      "thanhTuu":  "144"
                   },
                   {
                       "rank":  3,
@@ -222,6 +222,17 @@
                   },
                   {
                       "rank":  21,
+                      "ten":  "XeDap",
+                      "nghe":  "Kiếm",
+                      "phai":  "Chính",
+                      "cap":  140,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "140"
+                  },
+                  {
+                      "rank":  22,
                       "ten":  "MayKhau",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -232,29 +243,7 @@
                       "thanhTuu":  "140"
                   },
                   {
-                      "rank":  22,
-                      "ten":  "QuatChay",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  140,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
-                      "thanhTuu":  "140"
-                  },
-                  {
                       "rank":  23,
-                      "ten":  "TiVi",
-                      "nghe":  "Cầm sư",
-                      "phai":  "Tà",
-                      "cap":  140,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
-                      "thanhTuu":  "140"
-                  },
-                  {
-                      "rank":  24,
                       "ten":  "TuLanh",
                       "nghe":  "Ninja",
                       "phai":  "Tà",
@@ -265,10 +254,21 @@
                       "thanhTuu":  "140"
                   },
                   {
+                      "rank":  24,
+                      "ten":  "TiVi",
+                      "nghe":  "Cầm sư",
+                      "phai":  "Tà",
+                      "cap":  140,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "140"
+                  },
+                  {
                       "rank":  25,
-                      "ten":  "XeDap",
-                      "nghe":  "Kiếm",
-                      "phai":  "Chính",
+                      "ten":  "QuatChay",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
                       "cap":  140,
                       "capNghe":  10,
                       "trungSinh":  1,
@@ -1118,7 +1118,7 @@
                    "ten":  "SatThan",
                    "nghe":  "Cầm sư",
                    "phai":  "Chính",
-                   "cap":  143,
+                   "cap":  144,
                    "capNghe":  11,
                    "trungSinh":  3,
                    "online":  true,
