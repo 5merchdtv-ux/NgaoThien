@@ -211,6 +211,17 @@
                   },
                   {
                       "rank":  20,
+                      "ten":  "SatVun",
+                      "nghe":  "Cung",
+                      "phai":  "Chính",
+                      "cap":  140,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "140"
+                  },
+                  {
+                      "rank":  21,
                       "ten":  "MayKhau",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -221,21 +232,10 @@
                       "thanhTuu":  "140"
                   },
                   {
-                      "rank":  21,
+                      "rank":  22,
                       "ten":  "QuatChay",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
-                      "cap":  140,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
-                      "thanhTuu":  "140"
-                  },
-                  {
-                      "rank":  22,
-                      "ten":  "SatVun",
-                      "nghe":  "Cung",
-                      "phai":  "Chính",
                       "cap":  140,
                       "capNghe":  10,
                       "trungSinh":  1,
@@ -1170,6 +1170,17 @@
                },
                {
                    "rank":  7,
+                   "ten":  "MayKhau",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  140,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "609600"
+               },
+               {
+                   "rank":  8,
                    "ten":  "SatVun",
                    "nghe":  "Cung",
                    "phai":  "Chính",
@@ -1178,17 +1189,6 @@
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "602800"
-               },
-               {
-                   "rank":  8,
-                   "ten":  "MayKhau",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  140,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "569600"
                },
                {
                    "rank":  9,
