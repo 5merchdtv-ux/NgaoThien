@@ -211,6 +211,17 @@
                   },
                   {
                       "rank":  20,
+                      "ten":  "ThanhLong",
+                      "nghe":  "Cầm sư",
+                      "phai":  "Tà",
+                      "cap":  141,
+                      "capNghe":  9,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "141"
+                  },
+                  {
+                      "rank":  21,
                       "ten":  "QuatChay",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
@@ -221,7 +232,7 @@
                       "thanhTuu":  "141"
                   },
                   {
-                      "rank":  21,
+                      "rank":  22,
                       "ten":  "TuLanh",
                       "nghe":  "Ninja",
                       "phai":  "Tà",
@@ -232,23 +243,12 @@
                       "thanhTuu":  "141"
                   },
                   {
-                      "rank":  22,
+                      "rank":  23,
                       "ten":  "XeDap",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
                       "cap":  141,
                       "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
-                      "thanhTuu":  "141"
-                  },
-                  {
-                      "rank":  23,
-                      "ten":  "ThanhLong",
-                      "nghe":  "Cầm sư",
-                      "phai":  "Tà",
-                      "cap":  141,
-                      "capNghe":  9,
                       "trungSinh":  1,
                       "online":  true,
                       "thanhTuu":  "141"
@@ -622,7 +622,7 @@
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
                       "cap":  131,
-                      "capNghe":  6,
+                      "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
                       "thanhTuu":  "131"
@@ -1768,7 +1768,7 @@
                    "nghe":  "Đại phu",
                    "phai":  "Chính",
                    "cap":  131,
-                   "capNghe":  6,
+                   "capNghe":  8,
                    "trungSinh":  0,
                    "online":  true,
                    "thanhTuu":  "30000"
