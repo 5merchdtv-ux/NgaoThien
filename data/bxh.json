@@ -129,7 +129,7 @@
                       "cap":  154,
                       "capNghe":  10,
                       "trungSinh":  1,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "154"
                   },
                   {
@@ -261,7 +261,7 @@
                       "cap":  140,
                       "capNghe":  10,
                       "trungSinh":  1,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "140"
                   },
                   {
@@ -1220,7 +1220,7 @@
                    "cap":  154,
                    "capNghe":  10,
                    "trungSinh":  1,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "243400"
                },
                {
@@ -1335,6 +1335,17 @@
                },
                {
                    "rank":  22,
+                   "ten":  "TiVi",
+                   "nghe":  "Cầm sư",
+                   "phai":  "Tà",
+                   "cap":  140,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  false,
+                   "thanhTuu":  "102000"
+               },
+               {
+                   "rank":  23,
                    "ten":  "GaChoi1",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
@@ -1345,7 +1356,7 @@
                    "thanhTuu":  "101600"
                },
                {
-                   "rank":  23,
+                   "rank":  24,
                    "ten":  "LongNhi",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Chính",
@@ -1354,17 +1365,6 @@
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "85500"
-               },
-               {
-                   "rank":  24,
-                   "ten":  "TiVi",
-                   "nghe":  "Cầm sư",
-                   "phai":  "Tà",
-                   "cap":  140,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "72000"
                },
                {
                    "rank":  25,
