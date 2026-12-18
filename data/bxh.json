@@ -651,6 +651,17 @@
                   },
                   {
                       "rank":  60,
+                      "ten":  "zZzKissszZz",
+                      "nghe":  "Đại phu",
+                      "phai":  "Chính",
+                      "cap":  130,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "130"
+                  },
+                  {
+                      "rank":  61,
                       "ten":  "ninnnn",
                       "nghe":  "Ninja",
                       "phai":  "Chính",
@@ -661,7 +672,7 @@
                       "thanhTuu":  "130"
                   },
                   {
-                      "rank":  61,
+                      "rank":  62,
                       "ten":  "hello",
                       "nghe":  "Đao",
                       "phai":  "Chính",
@@ -670,17 +681,6 @@
                       "trungSinh":  0,
                       "online":  false,
                       "thanhTuu":  "130"
-                  },
-                  {
-                      "rank":  62,
-                      "ten":  "zZzKissszZz",
-                      "nghe":  "Đại phu",
-                      "phai":  "Chính",
-                      "cap":  129,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  true,
-                      "thanhTuu":  "129"
                   },
                   {
                       "rank":  63,
@@ -1822,7 +1822,7 @@
                    "ten":  "zZzKissszZz",
                    "nghe":  "Đại phu",
                    "phai":  "Chính",
-                   "cap":  129,
+                   "cap":  130,
                    "capNghe":  6,
                    "trungSinh":  0,
                    "online":  true,
