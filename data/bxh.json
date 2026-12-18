@@ -2,17 +2,6 @@
     "level":  [
                   {
                       "rank":  1,
-                      "ten":  "GaiNhaQue",
-                      "nghe":  "Cung",
-                      "phai":  "Chính",
-                      "cap":  148,
-                      "capNghe":  11,
-                      "trungSinh":  3,
-                      "online":  false,
-                      "thanhTuu":  "148"
-                  },
-                  {
-                      "rank":  2,
                       "ten":  "SatThan",
                       "nghe":  "Cầm sư",
                       "phai":  "Chính",
@@ -20,6 +9,17 @@
                       "capNghe":  11,
                       "trungSinh":  3,
                       "online":  true,
+                      "thanhTuu":  "148"
+                  },
+                  {
+                      "rank":  2,
+                      "ten":  "GaiNhaQue",
+                      "nghe":  "Cung",
+                      "phai":  "Chính",
+                      "cap":  148,
+                      "capNghe":  11,
+                      "trungSinh":  3,
+                      "online":  false,
                       "thanhTuu":  "148"
                   },
                   {
