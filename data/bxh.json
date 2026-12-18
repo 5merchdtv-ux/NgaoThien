@@ -442,17 +442,6 @@
                   },
                   {
                       "rank":  41,
-                      "ten":  "OMenDao",
-                      "nghe":  "Đao",
-                      "phai":  "Tà",
-                      "cap":  138,
-                      "capNghe":  8,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "138"
-                  },
-                  {
-                      "rank":  42,
                       "ten":  "mink",
                       "nghe":  "Cung",
                       "phai":  "Tà",
@@ -460,6 +449,17 @@
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "138"
+                  },
+                  {
+                      "rank":  42,
+                      "ten":  "OMenDao",
+                      "nghe":  "Đao",
+                      "phai":  "Tà",
+                      "cap":  138,
+                      "capNghe":  8,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "138"
                   },
                   {
@@ -1346,19 +1346,19 @@
                },
                {
                    "rank":  23,
-                   "ten":  "BlackBoy",
-                   "nghe":  "Đao",
+                   "ten":  "GirlBlack",
+                   "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
                    "cap":  141,
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
-                   "thanhTuu":  "70000"
+                   "thanhTuu":  "100000"
                },
                {
                    "rank":  24,
-                   "ten":  "GirlBlack",
-                   "nghe":  "Hàn Bảo Quân",
+                   "ten":  "BlackBoy",
+                   "nghe":  "Đao",
                    "phai":  "Tà",
                    "cap":  141,
                    "capNghe":  9,
