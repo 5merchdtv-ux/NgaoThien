@@ -646,7 +646,7 @@
                       "cap":  130,
                       "capNghe":  12,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "130"
                   },
                   {
@@ -1390,6 +1390,17 @@
                },
                {
                    "rank":  27,
+                   "ten":  "BoyBlack",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  141,
+                   "capNghe":  9,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "60000"
+               },
+               {
+                   "rank":  28,
                    "ten":  "TiVi",
                    "nghe":  "Cầm sư",
                    "phai":  "Tà",
@@ -1398,17 +1409,6 @@
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "60000"
-               },
-               {
-                   "rank":  28,
-                   "ten":  "BoyBlack",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  141,
-                   "capNghe":  9,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "50000"
                },
                {
                    "rank":  29,
@@ -1792,7 +1792,7 @@
                    "cap":  130,
                    "capNghe":  12,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "30000"
                },
                {
