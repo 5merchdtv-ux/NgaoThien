@@ -247,11 +247,11 @@
                       "ten":  "XeDap",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
-                      "cap":  140,
+                      "cap":  141,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "140"
+                      "thanhTuu":  "141"
                   },
                   {
                       "rank":  24,
@@ -611,7 +611,7 @@
                       "nghe":  "Đao",
                       "phai":  "Chính",
                       "cap":  131,
-                      "capNghe":  7,
+                      "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
                       "thanhTuu":  "131"
@@ -1379,6 +1379,17 @@
                },
                {
                    "rank":  26,
+                   "ten":  "XeDap",
+                   "nghe":  "Kiếm",
+                   "phai":  "Chính",
+                   "cap":  141,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "70000"
+               },
+               {
+                   "rank":  27,
                    "ten":  "SonGoKu",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1386,17 +1397,6 @@
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  false,
-                   "thanhTuu":  "70000"
-               },
-               {
-                   "rank":  27,
-                   "ten":  "XeDap",
-                   "nghe":  "Kiếm",
-                   "phai":  "Chính",
-                   "cap":  140,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
                    "thanhTuu":  "70000"
                },
                {
@@ -1757,7 +1757,7 @@
                    "nghe":  "Đao",
                    "phai":  "Chính",
                    "cap":  131,
-                   "capNghe":  7,
+                   "capNghe":  8,
                    "trungSinh":  0,
                    "online":  true,
                    "thanhTuu":  "30000"
