@@ -280,11 +280,11 @@
                       "ten":  "TuLanh",
                       "nghe":  "Ninja",
                       "phai":  "Tà",
-                      "cap":  141,
+                      "cap":  142,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "141"
+                      "thanhTuu":  "142"
                   },
                   {
                       "rank":  27,
@@ -530,17 +530,6 @@
                   },
                   {
                       "rank":  49,
-                      "ten":  "ChiChi",
-                      "nghe":  "Đại phu",
-                      "phai":  "Trung lập",
-                      "cap":  139,
-                      "capNghe":  8,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "139"
-                  },
-                  {
-                      "rank":  50,
                       "ten":  "NaNa",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
@@ -548,6 +537,17 @@
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "139"
+                  },
+                  {
+                      "rank":  50,
+                      "ten":  "ChiChi",
+                      "nghe":  "Đại phu",
+                      "phai":  "Trung lập",
+                      "cap":  139,
+                      "capNghe":  8,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "139"
                   },
                   {
@@ -1613,7 +1613,7 @@
                    "ten":  "TuLanh",
                    "nghe":  "Ninja",
                    "phai":  "Tà",
-                   "cap":  141,
+                   "cap":  142,
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
