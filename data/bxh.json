@@ -244,22 +244,22 @@
                   },
                   {
                       "rank":  23,
-                      "ten":  "MaLong",
-                      "nghe":  "Đại phu",
+                      "ten":  "HauNghe",
+                      "nghe":  "Cung",
                       "phai":  "Tà",
                       "cap":  142,
-                      "capNghe":  10,
+                      "capNghe":  9,
                       "trungSinh":  1,
                       "online":  true,
                       "thanhTuu":  "142"
                   },
                   {
                       "rank":  24,
-                      "ten":  "HauNghe",
-                      "nghe":  "Cung",
+                      "ten":  "MaLong",
+                      "nghe":  "Đại phu",
                       "phai":  "Tà",
                       "cap":  142,
-                      "capNghe":  9,
+                      "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
                       "thanhTuu":  "142"
@@ -508,17 +508,6 @@
                   },
                   {
                       "rank":  47,
-                      "ten":  "ChiChi",
-                      "nghe":  "Đại phu",
-                      "phai":  "Trung lập",
-                      "cap":  139,
-                      "capNghe":  8,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "139"
-                  },
-                  {
-                      "rank":  48,
                       "ten":  "EMie",
                       "nghe":  "Thần Nữ",
                       "phai":  "Chính",
@@ -526,6 +515,17 @@
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "139"
+                  },
+                  {
+                      "rank":  48,
+                      "ten":  "ChiChi",
+                      "nghe":  "Đại phu",
+                      "phai":  "Trung lập",
+                      "cap":  139,
+                      "capNghe":  8,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "139"
                   },
                   {
