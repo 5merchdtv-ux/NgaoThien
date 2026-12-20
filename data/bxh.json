@@ -299,9 +299,9 @@
                   },
                   {
                       "rank":  28,
-                      "ten":  "NoiComDien",
-                      "nghe":  "Thương",
-                      "phai":  "Chính",
+                      "ten":  "MaLong",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
                       "cap":  141,
                       "capNghe":  10,
                       "trungSinh":  1,
@@ -310,9 +310,9 @@
                   },
                   {
                       "rank":  29,
-                      "ten":  "MaLong",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
+                      "ten":  "NoiComDien",
+                      "nghe":  "Thương",
+                      "phai":  "Chính",
                       "cap":  141,
                       "capNghe":  10,
                       "trungSinh":  1,
@@ -338,7 +338,7 @@
                       "cap":  150,
                       "capNghe":  10,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "150"
                   },
                   {
@@ -470,7 +470,7 @@
                       "cap":  139,
                       "capNghe":  8,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "139"
                   },
                   {
@@ -1242,7 +1242,7 @@
                    "cap":  150,
                    "capNghe":  10,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "230000"
                },
                {
@@ -1660,7 +1660,7 @@
                    "cap":  139,
                    "capNghe":  8,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
