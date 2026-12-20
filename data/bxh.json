@@ -247,11 +247,11 @@
                       "ten":  "XeDap",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
-                      "cap":  141,
+                      "cap":  142,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "141"
+                      "thanhTuu":  "142"
                   },
                   {
                       "rank":  24,
@@ -288,22 +288,22 @@
                   },
                   {
                       "rank":  27,
-                      "ten":  "SatVun",
+                      "ten":  "HauNghe",
                       "nghe":  "Cung",
-                      "phai":  "Chính",
+                      "phai":  "Tà",
                       "cap":  141,
-                      "capNghe":  10,
+                      "capNghe":  9,
                       "trungSinh":  1,
                       "online":  true,
                       "thanhTuu":  "141"
                   },
                   {
                       "rank":  28,
-                      "ten":  "HauNghe",
+                      "ten":  "SatVun",
                       "nghe":  "Cung",
-                      "phai":  "Tà",
+                      "phai":  "Chính",
                       "cap":  141,
-                      "capNghe":  9,
+                      "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
                       "thanhTuu":  "141"
@@ -533,11 +533,11 @@
                       "ten":  "HackQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  138,
+                      "cap":  139,
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "138"
+                      "thanhTuu":  "139"
                   },
                   {
                       "rank":  50,
@@ -1382,7 +1382,7 @@
                    "ten":  "XeDap",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
-                   "cap":  141,
+                   "cap":  142,
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
@@ -1643,6 +1643,17 @@
                },
                {
                    "rank":  50,
+                   "ten":  "HackQuyen",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  139,
+                   "capNghe":  8,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  51,
                    "ten":  "LongGx",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
@@ -1653,7 +1664,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  51,
+                   "rank":  52,
                    "ten":  "OMenDao",
                    "nghe":  "Đao",
                    "phai":  "Tà",
@@ -1664,7 +1675,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  52,
+                   "rank":  53,
                    "ten":  "zZzBynzZz",
                    "nghe":  "Đao",
                    "phai":  "Chính",
@@ -1675,19 +1686,8 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  53,
-                   "ten":  "BachQuyen",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  138,
-                   "capNghe":  8,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30000"
-               },
-               {
                    "rank":  54,
-                   "ten":  "HackQuyen",
+                   "ten":  "BachQuyen",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
                    "cap":  138,
