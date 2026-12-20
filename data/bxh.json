@@ -85,7 +85,7 @@
                       "cap":  148,
                       "capNghe":  10,
                       "trungSinh":  2,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "148"
                   },
                   {
@@ -266,8 +266,8 @@
                   },
                   {
                       "rank":  25,
-                      "ten":  "TiVi",
-                      "nghe":  "Cầm sư",
+                      "ten":  "MaLong",
+                      "nghe":  "Đại phu",
                       "phai":  "Tà",
                       "cap":  141,
                       "capNghe":  10,
@@ -277,8 +277,8 @@
                   },
                   {
                       "rank":  26,
-                      "ten":  "MaLong",
-                      "nghe":  "Đại phu",
+                      "ten":  "TiVi",
+                      "nghe":  "Cầm sư",
                       "phai":  "Tà",
                       "cap":  141,
                       "capNghe":  10,
@@ -1341,7 +1341,7 @@
                    "cap":  148,
                    "capNghe":  10,
                    "trungSinh":  2,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "104000"
                },
                {
