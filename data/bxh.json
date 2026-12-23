@@ -266,8 +266,8 @@
                   },
                   {
                       "rank":  25,
-                      "ten":  "QuatChay",
-                      "nghe":  "Đại phu",
+                      "ten":  "TuLanh",
+                      "nghe":  "Ninja",
                       "phai":  "Tà",
                       "cap":  144,
                       "capNghe":  10,
@@ -277,8 +277,8 @@
                   },
                   {
                       "rank":  26,
-                      "ten":  "TuLanh",
-                      "nghe":  "Ninja",
+                      "ten":  "QuatChay",
+                      "nghe":  "Đại phu",
                       "phai":  "Tà",
                       "cap":  144,
                       "capNghe":  10,
@@ -1434,6 +1434,17 @@
                },
                {
                    "rank":  31,
+                   "ten":  "mink3",
+                   "nghe":  "Hàn Bảo Quân",
+                   "phai":  "Tà",
+                   "cap":  150,
+                   "capNghe":  10,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "50150"
+               },
+               {
+                   "rank":  32,
                    "ten":  "HaHaHa",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1444,7 +1455,7 @@
                    "thanhTuu":  "45500"
                },
                {
-                   "rank":  32,
+                   "rank":  33,
                    "ten":  "HauNghe",
                    "nghe":  "Cung",
                    "phai":  "Tà",
@@ -1455,7 +1466,7 @@
                    "thanhTuu":  "40000"
                },
                {
-                   "rank":  33,
+                   "rank":  34,
                    "ten":  "SODA",
                    "nghe":  "Ninja",
                    "phai":  "Chính",
@@ -1466,7 +1477,7 @@
                    "thanhTuu":  "40000"
                },
                {
-                   "rank":  34,
+                   "rank":  35,
                    "ten":  "coffeesua",
                    "nghe":  "Ninja",
                    "phai":  "Chính",
@@ -1477,7 +1488,7 @@
                    "thanhTuu":  "37500"
                },
                {
-                   "rank":  35,
+                   "rank":  36,
                    "ten":  "AMiLy",
                    "nghe":  "Đao",
                    "phai":  "Chính",
@@ -1486,17 +1497,6 @@
                    "trungSinh":  0,
                    "online":  false,
                    "thanhTuu":  "33000"
-               },
-               {
-                   "rank":  36,
-                   "ten":  "mink3",
-                   "nghe":  "Hàn Bảo Quân",
-                   "phai":  "Tà",
-                   "cap":  150,
-                   "capNghe":  10,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30150"
                },
                {
                    "rank":  37,
