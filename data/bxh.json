@@ -211,17 +211,6 @@
                   },
                   {
                       "rank":  20,
-                      "ten":  "ThanhLong",
-                      "nghe":  "Cầm sư",
-                      "phai":  "Tà",
-                      "cap":  148,
-                      "capNghe":  9,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "148"
-                  },
-                  {
-                      "rank":  21,
                       "ten":  "zZzKisszZz",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
@@ -229,6 +218,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "148"
+                  },
+                  {
+                      "rank":  21,
+                      "ten":  "ThanhLong",
+                      "nghe":  "Cầm sư",
+                      "phai":  "Tà",
+                      "cap":  148,
+                      "capNghe":  9,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "148"
                   },
                   {
@@ -1371,7 +1371,7 @@
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Trung lập",
-                   "cap":  47,
+                   "cap":  59,
                    "capNghe":  1,
                    "trungSinh":  0,
                    "online":  true,
