@@ -684,6 +684,17 @@
                   },
                   {
                       "rank":  63,
+                      "ten":  "BaVuong",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  129,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "129"
+                  },
+                  {
+                      "rank":  64,
                       "ten":  "NeverDonate",
                       "nghe":  "Thương",
                       "phai":  "Trung lập",
@@ -691,17 +702,6 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "128"
-                  },
-                  {
-                      "rank":  64,
-                      "ten":  "BaVuong",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Tà",
-                      "cap":  128,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "128"
                   },
                   {
@@ -1294,7 +1294,7 @@
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
-                   "cap":  128,
+                   "cap":  129,
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  true,
