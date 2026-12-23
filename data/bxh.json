@@ -5,11 +5,11 @@
                       "ten":  "SatThan",
                       "nghe":  "Cầm sư",
                       "phai":  "Chính",
-                      "cap":  160,
+                      "cap":  161,
                       "capNghe":  11,
                       "trungSinh":  3,
                       "online":  true,
-                      "thanhTuu":  "160"
+                      "thanhTuu":  "161"
                   },
                   {
                       "rank":  2,
@@ -739,6 +739,17 @@
                   },
                   {
                       "rank":  68,
+                      "ten":  "BaVuong",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  124,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "124"
+                  },
+                  {
+                      "rank":  69,
                       "ten":  "September",
                       "nghe":  "Đao",
                       "phai":  "Trung lập",
@@ -749,7 +760,7 @@
                       "thanhTuu":  "124"
                   },
                   {
-                      "rank":  69,
+                      "rank":  70,
                       "ten":  "August",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Trung lập",
@@ -757,17 +768,6 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "124"
-                  },
-                  {
-                      "rank":  70,
-                      "ten":  "BaVuong",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Tà",
-                      "cap":  124,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "124"
                   },
                   {
@@ -1107,7 +1107,7 @@
                    "ten":  "SatThan",
                    "nghe":  "Cầm sư",
                    "phai":  "Chính",
-                   "cap":  160,
+                   "cap":  161,
                    "capNghe":  11,
                    "trungSinh":  3,
                    "online":  true,
@@ -1155,7 +1155,7 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "812450"
+                   "thanhTuu":  "812500"
                },
                {
                    "rank":  6,
@@ -1463,7 +1463,7 @@
                    "capNghe":  9,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "41250"
+                   "thanhTuu":  "41300"
                },
                {
                    "rank":  34,
@@ -1518,7 +1518,7 @@
                    "capNghe":  9,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "31250"
+                   "thanhTuu":  "31300"
                },
                {
                    "rank":  39,
@@ -1529,7 +1529,7 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "31250"
+                   "thanhTuu":  "31300"
                },
                {
                    "rank":  40,
