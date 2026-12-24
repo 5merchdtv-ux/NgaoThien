@@ -236,11 +236,11 @@
                       "ten":  "LongNhi",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
-                      "cap":  149,
+                      "cap":  150,
                       "capNghe":  9,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "149"
+                      "thanhTuu":  "150"
                   },
                   {
                       "rank":  23,
@@ -299,17 +299,6 @@
                   },
                   {
                       "rank":  28,
-                      "ten":  "TiVi",
-                      "nghe":  "Cầm sư",
-                      "phai":  "Tà",
-                      "cap":  145,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "145"
-                  },
-                  {
-                      "rank":  29,
                       "ten":  "NoiComDien",
                       "nghe":  "Thương",
                       "phai":  "Chính",
@@ -317,6 +306,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "145"
+                  },
+                  {
+                      "rank":  29,
+                      "ten":  "TiVi",
+                      "nghe":  "Cầm sư",
+                      "phai":  "Tà",
+                      "cap":  145,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "145"
                   },
                   {
@@ -1393,7 +1393,7 @@
                    "ten":  "LongNhi",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Chính",
-                   "cap":  149,
+                   "cap":  150,
                    "capNghe":  9,
                    "trungSinh":  1,
                    "online":  true,
