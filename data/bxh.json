@@ -85,7 +85,7 @@
                       "cap":  150,
                       "capNghe":  10,
                       "trungSinh":  2,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "150"
                   },
                   {
@@ -1122,7 +1122,7 @@
                    "capNghe":  11,
                    "trungSinh":  3,
                    "online":  true,
-                   "thanhTuu":  "3102200"
+                   "thanhTuu":  "3116700"
                },
                {
                    "rank":  3,
@@ -1133,7 +1133,7 @@
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
-                   "thanhTuu":  "1849700"
+                   "thanhTuu":  "1878700"
                },
                {
                    "rank":  4,
@@ -1210,7 +1210,7 @@
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
-                   "thanhTuu":  "390800"
+                   "thanhTuu":  "417800"
                },
                {
                    "rank":  11,
@@ -1276,7 +1276,7 @@
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
-                   "thanhTuu":  "165000"
+                   "thanhTuu":  "192000"
                },
                {
                    "rank":  17,
@@ -1330,8 +1330,8 @@
                    "cap":  150,
                    "capNghe":  10,
                    "trungSinh":  2,
-                   "online":  true,
-                   "thanhTuu":  "115000"
+                   "online":  false,
+                   "thanhTuu":  "122000"
                },
                {
                    "rank":  22,
@@ -1346,6 +1346,17 @@
                },
                {
                    "rank":  23,
+                   "ten":  "GaChoi1",
+                   "nghe":  "Kiếm",
+                   "phai":  "Chính",
+                   "cap":  153,
+                   "capNghe":  10,
+                   "trungSinh":  2,
+                   "online":  true,
+                   "thanhTuu":  "105400"
+               },
+               {
+                   "rank":  24,
                    "ten":  "AnhNongDan",
                    "nghe":  "Đại phu",
                    "phai":  "Chính",
@@ -1354,17 +1365,6 @@
                    "trungSinh":  2,
                    "online":  false,
                    "thanhTuu":  "104000"
-               },
-               {
-                   "rank":  24,
-                   "ten":  "GaChoi1",
-                   "nghe":  "Kiếm",
-                   "phai":  "Chính",
-                   "cap":  153,
-                   "capNghe":  10,
-                   "trungSinh":  2,
-                   "online":  true,
-                   "thanhTuu":  "102100"
                },
                {
                    "rank":  25,
