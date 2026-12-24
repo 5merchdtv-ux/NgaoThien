@@ -90,17 +90,6 @@
                   },
                   {
                       "rank":  9,
-                      "ten":  "AnhNongDan",
-                      "nghe":  "Đại phu",
-                      "phai":  "Chính",
-                      "cap":  148,
-                      "capNghe":  10,
-                      "trungSinh":  2,
-                      "online":  false,
-                      "thanhTuu":  "148"
-                  },
-                  {
-                      "rank":  10,
                       "ten":  "BanLa",
                       "nghe":  "Đao",
                       "phai":  "Tà",
@@ -108,6 +97,17 @@
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
+                      "thanhTuu":  "148"
+                  },
+                  {
+                      "rank":  10,
+                      "ten":  "AnhNongDan",
+                      "nghe":  "Đại phu",
+                      "phai":  "Chính",
+                      "cap":  148,
+                      "capNghe":  10,
+                      "trungSinh":  2,
+                      "online":  false,
                       "thanhTuu":  "148"
                   },
                   {
@@ -401,11 +401,11 @@
                       "ten":  "BaVuong",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  143,
+                      "cap":  144,
                       "capNghe":  9,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "143"
+                      "thanhTuu":  "144"
                   },
                   {
                       "rank":  38,
@@ -519,17 +519,6 @@
                   },
                   {
                       "rank":  48,
-                      "ten":  "LongGx",
-                      "nghe":  "Kiếm",
-                      "phai":  "Chính",
-                      "cap":  139,
-                      "capNghe":  8,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "139"
-                  },
-                  {
-                      "rank":  49,
                       "ten":  "BachQuyen",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
@@ -537,6 +526,17 @@
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "139"
+                  },
+                  {
+                      "rank":  49,
+                      "ten":  "LongGx",
+                      "nghe":  "Kiếm",
+                      "phai":  "Chính",
+                      "cap":  139,
+                      "capNghe":  8,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "139"
                   },
                   {
@@ -1272,7 +1272,7 @@
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
-                   "cap":  143,
+                   "cap":  144,
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
