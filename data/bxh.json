@@ -563,6 +563,17 @@
                   },
                   {
                       "rank":  52,
+                      "ten":  "ThanY",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
+                      "cap":  139,
+                      "capNghe":  8,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "139"
+                  },
+                  {
+                      "rank":  53,
                       "ten":  "ChiChi",
                       "nghe":  "Đại phu",
                       "phai":  "Trung lập",
@@ -571,17 +582,6 @@
                       "trungSinh":  0,
                       "online":  false,
                       "thanhTuu":  "139"
-                  },
-                  {
-                      "rank":  53,
-                      "ten":  "ThanY",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  138,
-                      "capNghe":  8,
-                      "trungSinh":  0,
-                      "online":  true,
-                      "thanhTuu":  "138"
                   },
                   {
                       "rank":  54,
@@ -1327,7 +1327,7 @@
                    "ten":  "ThanY",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
-                   "cap":  138,
+                   "cap":  139,
                    "capNghe":  8,
                    "trungSinh":  0,
                    "online":  true,
