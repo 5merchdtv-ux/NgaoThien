@@ -343,17 +343,6 @@
                   },
                   {
                       "rank":  32,
-                      "ten":  "MayKhau",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Tà",
-                      "cap":  148,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
-                      "thanhTuu":  "148"
-                  },
-                  {
-                      "rank":  33,
                       "ten":  "mink2",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
@@ -364,15 +353,26 @@
                       "thanhTuu":  "148"
                   },
                   {
+                      "rank":  33,
+                      "ten":  "MayKhau",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  148,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "148"
+                  },
+                  {
                       "rank":  34,
                       "ten":  "mink1",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
-                      "cap":  147,
+                      "cap":  148,
                       "capNghe":  9,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "147"
+                      "thanhTuu":  "148"
                   },
                   {
                       "rank":  35,
@@ -541,17 +541,6 @@
                   },
                   {
                       "rank":  50,
-                      "ten":  "EMie",
-                      "nghe":  "Thần Nữ",
-                      "phai":  "Chính",
-                      "cap":  139,
-                      "capNghe":  8,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "139"
-                  },
-                  {
-                      "rank":  51,
                       "ten":  "ThanY",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
@@ -559,6 +548,17 @@
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
+                      "thanhTuu":  "139"
+                  },
+                  {
+                      "rank":  51,
+                      "ten":  "EMie",
+                      "nghe":  "Thần Nữ",
+                      "phai":  "Chính",
+                      "cap":  139,
+                      "capNghe":  8,
+                      "trungSinh":  0,
+                      "online":  false,
                       "thanhTuu":  "139"
                   },
                   {
@@ -1533,22 +1533,22 @@
                },
                {
                    "rank":  40,
-                   "ten":  "mink3",
-                   "nghe":  "Hàn Bảo Quân",
+                   "ten":  "mink1",
+                   "nghe":  "Đại phu",
                    "phai":  "Tà",
                    "cap":  148,
-                   "capNghe":  10,
+                   "capNghe":  9,
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "31450"
                },
                {
                    "rank":  41,
-                   "ten":  "mink1",
-                   "nghe":  "Đại phu",
+                   "ten":  "mink3",
+                   "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
-                   "cap":  147,
-                   "capNghe":  9,
+                   "cap":  148,
+                   "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "31450"
