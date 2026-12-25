@@ -475,6 +475,17 @@
                   },
                   {
                       "rank":  44,
+                      "ten":  "ThanY",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
+                      "cap":  142,
+                      "capNghe":  9,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "142"
+                  },
+                  {
+                      "rank":  45,
                       "ten":  "hbqhbq",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -483,17 +494,6 @@
                       "trungSinh":  0,
                       "online":  false,
                       "thanhTuu":  "142"
-                  },
-                  {
-                      "rank":  45,
-                      "ten":  "ThanY",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  141,
-                      "capNghe":  9,
-                      "trungSinh":  0,
-                      "online":  true,
-                      "thanhTuu":  "141"
                   },
                   {
                       "rank":  46,
@@ -1327,7 +1327,7 @@
                    "ten":  "ThanY",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
-                   "cap":  141,
+                   "cap":  142,
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
