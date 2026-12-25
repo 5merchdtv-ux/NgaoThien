@@ -123,17 +123,6 @@
                   },
                   {
                       "rank":  12,
-                      "ten":  "TraiAnChoi",
-                      "nghe":  "Đàm Hoa Liên",
-                      "phai":  "Chính",
-                      "cap":  148,
-                      "capNghe":  10,
-                      "trungSinh":  2,
-                      "online":  false,
-                      "thanhTuu":  "148"
-                  },
-                  {
-                      "rank":  13,
                       "ten":  "GaChoi3",
                       "nghe":  "Thương",
                       "phai":  "Chính",
@@ -141,6 +130,17 @@
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
+                      "thanhTuu":  "148"
+                  },
+                  {
+                      "rank":  13,
+                      "ten":  "TraiAnChoi",
+                      "nghe":  "Đàm Hoa Liên",
+                      "phai":  "Chính",
+                      "cap":  148,
+                      "capNghe":  10,
+                      "trungSinh":  2,
+                      "online":  false,
                       "thanhTuu":  "148"
                   },
                   {
@@ -401,11 +401,11 @@
                       "ten":  "ThanY",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
-                      "cap":  144,
+                      "cap":  145,
                       "capNghe":  9,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "144"
+                      "thanhTuu":  "145"
                   },
                   {
                       "rank":  38,
@@ -1313,10 +1313,10 @@
                },
                {
                    "rank":  20,
-                   "ten":  "GirlBlack",
-                   "nghe":  "Hàn Bảo Quân",
+                   "ten":  "ThanY",
+                   "nghe":  "Đại phu",
                    "phai":  "Tà",
-                   "cap":  144,
+                   "cap":  145,
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
@@ -1324,8 +1324,8 @@
                },
                {
                    "rank":  21,
-                   "ten":  "ThanY",
-                   "nghe":  "Đại phu",
+                   "ten":  "GirlBlack",
+                   "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
                    "cap":  144,
                    "capNghe":  9,
@@ -1404,7 +1404,7 @@
                    "ten":  "VuongSoNhien",
                    "nghe":  "Cung",
                    "phai":  "Tà",
-                   "cap":  109,
+                   "cap":  110,
                    "capNghe":  5,
                    "trungSinh":  0,
                    "online":  true,
