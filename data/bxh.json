@@ -695,6 +695,17 @@
                   },
                   {
                       "rank":  64,
+                      "ten":  "ThanY",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
+                      "cap":  129,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "129"
+                  },
+                  {
+                      "rank":  65,
                       "ten":  "NeverDonate",
                       "nghe":  "Thương",
                       "phai":  "Trung lập",
@@ -705,7 +716,7 @@
                       "thanhTuu":  "128"
                   },
                   {
-                      "rank":  65,
+                      "rank":  66,
                       "ten":  "654321",
                       "nghe":  "Đàm Hoa Liên",
                       "phai":  "Chính",
@@ -713,17 +724,6 @@
                       "capNghe":  7,
                       "trungSinh":  0,
                       "online":  false,
-                      "thanhTuu":  "128"
-                  },
-                  {
-                      "rank":  66,
-                      "ten":  "ThanY",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  128,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  true,
                       "thanhTuu":  "128"
                   },
                   {
@@ -1327,7 +1327,7 @@
                    "ten":  "ThanY",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
-                   "cap":  128,
+                   "cap":  129,
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  true,
