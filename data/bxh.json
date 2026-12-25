@@ -189,17 +189,6 @@
                   },
                   {
                       "rank":  18,
-                      "ten":  "taolao2",
-                      "nghe":  "Tử Hào",
-                      "phai":  "Tà",
-                      "cap":  152,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "152"
-                  },
-                  {
-                      "rank":  19,
                       "ten":  "LongNhi",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -207,6 +196,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "152"
+                  },
+                  {
+                      "rank":  19,
+                      "ten":  "taolao2",
+                      "nghe":  "Tử Hào",
+                      "phai":  "Tà",
+                      "cap":  152,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "152"
                   },
                   {
@@ -390,11 +390,11 @@
                       "ten":  "BaVuong",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  148,
+                      "cap":  149,
                       "capNghe":  9,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "148"
+                      "thanhTuu":  "149"
                   },
                   {
                       "rank":  37,
@@ -717,6 +717,17 @@
                   },
                   {
                       "rank":  66,
+                      "ten":  "ThanY",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
+                      "cap":  126,
+                      "capNghe":  7,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "126"
+                  },
+                  {
+                      "rank":  67,
                       "ten":  "cafe02",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Trung lập",
@@ -727,7 +738,7 @@
                       "thanhTuu":  "126"
                   },
                   {
-                      "rank":  67,
+                      "rank":  68,
                       "ten":  "cafe01",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -736,17 +747,6 @@
                       "trungSinh":  0,
                       "online":  true,
                       "thanhTuu":  "126"
-                  },
-                  {
-                      "rank":  68,
-                      "ten":  "ThanY",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  125,
-                      "capNghe":  7,
-                      "trungSinh":  0,
-                      "online":  true,
-                      "thanhTuu":  "125"
                   },
                   {
                       "rank":  69,
@@ -1166,7 +1166,7 @@
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
-                   "thanhTuu":  "690000"
+                   "thanhTuu":  "700000"
                },
                {
                    "rank":  7,
@@ -1228,7 +1228,7 @@
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
-                   "cap":  148,
+                   "cap":  149,
                    "capNghe":  9,
                    "trungSinh":  0,
                    "online":  true,
@@ -1327,7 +1327,7 @@
                    "ten":  "ThanY",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
-                   "cap":  125,
+                   "cap":  126,
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  true,
