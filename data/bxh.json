@@ -8,7 +8,7 @@
                       "cap":  164,
                       "capNghe":  11,
                       "trungSinh":  3,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "164"
                   },
                   {
@@ -618,20 +618,20 @@
                   },
                   {
                       "rank":  57,
-                      "ten":  "123456",
-                      "nghe":  "Kiếm",
-                      "phai":  "Chính",
+                      "ten":  "VuongSoNhien",
+                      "nghe":  "Cung",
+                      "phai":  "Tà",
                       "cap":  135,
                       "capNghe":  8,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "135"
                   },
                   {
                       "rank":  58,
-                      "ten":  "VuongSoNhien",
-                      "nghe":  "Cung",
-                      "phai":  "Tà",
+                      "ten":  "123456",
+                      "nghe":  "Kiếm",
+                      "phai":  "Chính",
                       "cap":  135,
                       "capNghe":  8,
                       "trungSinh":  0,
@@ -1110,7 +1110,7 @@
                    "cap":  164,
                    "capNghe":  11,
                    "trungSinh":  3,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "5614358"
                },
                {
@@ -1154,7 +1154,7 @@
                    "cap":  135,
                    "capNghe":  8,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "1010000"
                },
                {
