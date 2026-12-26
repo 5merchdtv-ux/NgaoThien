@@ -148,11 +148,11 @@
                       "ten":  "HauNghe",
                       "nghe":  "Cung",
                       "phai":  "Tà",
-                      "cap":  142,
+                      "cap":  143,
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
-                      "thanhTuu":  "142"
+                      "thanhTuu":  "143"
                   },
                   {
                       "rank":  15,
@@ -481,7 +481,7 @@
                       "cap":  143,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "143"
                   },
                   {
@@ -1154,11 +1154,22 @@
                    "cap":  143,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "1180000"
                },
                {
                    "rank":  6,
+                   "ten":  "GaChoi1",
+                   "nghe":  "Kiếm",
+                   "phai":  "Chính",
+                   "cap":  155,
+                   "capNghe":  10,
+                   "trungSinh":  2,
+                   "online":  true,
+                   "thanhTuu":  "816400"
+               },
+               {
+                   "rank":  7,
                    "ten":  "TieuPhung",
                    "nghe":  "Đàm Hoa Liên",
                    "phai":  "Tà",
@@ -1167,17 +1178,6 @@
                    "trungSinh":  2,
                    "online":  true,
                    "thanhTuu":  "700000"
-               },
-               {
-                   "rank":  7,
-                   "ten":  "GaChoi1",
-                   "nghe":  "Kiếm",
-                   "phai":  "Chính",
-                   "cap":  155,
-                   "capNghe":  10,
-                   "trungSinh":  2,
-                   "online":  true,
-                   "thanhTuu":  "664400"
                },
                {
                    "rank":  8,
@@ -1239,7 +1239,7 @@
                    "ten":  "HauNghe",
                    "nghe":  "Cung",
                    "phai":  "Tà",
-                   "cap":  142,
+                   "cap":  143,
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
@@ -1247,17 +1247,6 @@
                },
                {
                    "rank":  14,
-                   "ten":  "mink",
-                   "nghe":  "Cung",
-                   "phai":  "Tà",
-                   "cap":  152,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "354650"
-               },
-               {
-                   "rank":  15,
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
@@ -1268,7 +1257,7 @@
                    "thanhTuu":  "285000"
                },
                {
-                   "rank":  16,
+                   "rank":  15,
                    "ten":  "ThanhLong",
                    "nghe":  "Cầm sư",
                    "phai":  "Tà",
@@ -1279,7 +1268,7 @@
                    "thanhTuu":  "251000"
                },
                {
-                   "rank":  17,
+                   "rank":  16,
                    "ten":  "TieuLong",
                    "nghe":  "Tử Hào",
                    "phai":  "Tà",
@@ -1290,7 +1279,7 @@
                    "thanhTuu":  "210000"
                },
                {
-                   "rank":  18,
+                   "rank":  17,
                    "ten":  "BlackGirl",
                    "nghe":  "Kiếm",
                    "phai":  "Tà",
@@ -1301,7 +1290,7 @@
                    "thanhTuu":  "210000"
                },
                {
-                   "rank":  19,
+                   "rank":  18,
                    "ten":  "TiVi",
                    "nghe":  "Cầm sư",
                    "phai":  "Tà",
@@ -1310,6 +1299,17 @@
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "203000"
+               },
+               {
+                   "rank":  19,
+                   "ten":  "mink",
+                   "nghe":  "Cung",
+                   "phai":  "Tà",
+                   "cap":  152,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "164650"
                },
                {
                    "rank":  20,
