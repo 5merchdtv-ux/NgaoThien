@@ -981,6 +981,17 @@
                   },
                   {
                       "rank":  90,
+                      "ten":  "AAA0005",
+                      "nghe":  "Cung",
+                      "phai":  "Tà",
+                      "cap":  117,
+                      "capNghe":  6,
+                      "trungSinh":  0,
+                      "online":  true,
+                      "thanhTuu":  "117"
+                  },
+                  {
+                      "rank":  91,
                       "ten":  "0000",
                       "nghe":  "Đao",
                       "phai":  "Chính",
@@ -991,7 +1002,7 @@
                       "thanhTuu":  "116"
                   },
                   {
-                      "rank":  91,
+                      "rank":  92,
                       "ten":  "TestDP",
                       "nghe":  "Đại phu",
                       "phai":  "Trung lập",
@@ -1002,7 +1013,7 @@
                       "thanhTuu":  "116"
                   },
                   {
-                      "rank":  92,
+                      "rank":  93,
                       "ten":  "AiRi",
                       "nghe":  "Thần Nữ",
                       "phai":  "Chính",
@@ -1013,7 +1024,7 @@
                       "thanhTuu":  "116"
                   },
                   {
-                      "rank":  93,
+                      "rank":  94,
                       "ten":  "HanPhiQuang",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -1024,7 +1035,7 @@
                       "thanhTuu":  "115"
                   },
                   {
-                      "rank":  94,
+                      "rank":  95,
                       "ten":  "KiemMa",
                       "nghe":  "Kiếm",
                       "phai":  "Trung lập",
@@ -1035,7 +1046,7 @@
                       "thanhTuu":  "115"
                   },
                   {
-                      "rank":  95,
+                      "rank":  96,
                       "ten":  "UyenHeo",
                       "nghe":  "Đại phu",
                       "phai":  "Chính",
@@ -1046,7 +1057,7 @@
                       "thanhTuu":  "115"
                   },
                   {
-                      "rank":  96,
+                      "rank":  97,
                       "ten":  "LePhiVu",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Chính",
@@ -1057,8 +1068,8 @@
                       "thanhTuu":  "115"
                   },
                   {
-                      "rank":  97,
-                      "ten":  "AAA0005",
+                      "rank":  98,
+                      "ten":  "AAA006",
                       "nghe":  "Cung",
                       "phai":  "Tà",
                       "cap":  115,
@@ -1068,7 +1079,7 @@
                       "thanhTuu":  "115"
                   },
                   {
-                      "rank":  98,
+                      "rank":  99,
                       "ten":  "1c2312c3",
                       "nghe":  "Cầm sư",
                       "phai":  "Tà",
@@ -1079,20 +1090,9 @@
                       "thanhTuu":  "115"
                   },
                   {
-                      "rank":  99,
+                      "rank":  100,
                       "ten":  "DaizenZ1",
                       "nghe":  "Hàn Bảo Quân",
-                      "phai":  "Chính",
-                      "cap":  114,
-                      "capNghe":  6,
-                      "trungSinh":  0,
-                      "online":  false,
-                      "thanhTuu":  "114"
-                  },
-                  {
-                      "rank":  100,
-                      "ten":  "HanBaoDao",
-                      "nghe":  "Đao",
                       "phai":  "Chính",
                       "cap":  114,
                       "capNghe":  6,
@@ -2083,6 +2083,17 @@
                },
                {
                    "rank":  90,
+                   "ten":  "AAA0005",
+                   "nghe":  "Cung",
+                   "phai":  "Tà",
+                   "cap":  117,
+                   "capNghe":  6,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  91,
                    "ten":  "DaiZenz",
                    "nghe":  "Đao",
                    "phai":  "Chính",
@@ -2093,7 +2104,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  91,
+                   "rank":  92,
                    "ten":  "DonQuijote",
                    "nghe":  "Đao",
                    "phai":  "Chính",
@@ -2104,7 +2115,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  92,
+                   "rank":  93,
                    "ten":  "DonQuixote",
                    "nghe":  "Thần Nữ",
                    "phai":  "Chính",
@@ -2115,7 +2126,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  93,
+                   "rank":  94,
                    "ten":  "0000",
                    "nghe":  "Đao",
                    "phai":  "Chính",
@@ -2126,7 +2137,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  94,
+                   "rank":  95,
                    "ten":  "AiRi",
                    "nghe":  "Thần Nữ",
                    "phai":  "Chính",
@@ -2137,7 +2148,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  95,
+                   "rank":  96,
                    "ten":  "TestDP",
                    "nghe":  "Đại phu",
                    "phai":  "Trung lập",
@@ -2148,7 +2159,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  96,
+                   "rank":  97,
                    "ten":  "1c2312c3",
                    "nghe":  "Cầm sư",
                    "phai":  "Tà",
@@ -2159,8 +2170,8 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  97,
-                   "ten":  "AAA0005",
+                   "rank":  98,
+                   "ten":  "AAA006",
                    "nghe":  "Cung",
                    "phai":  "Tà",
                    "cap":  115,
@@ -2170,7 +2181,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  98,
+                   "rank":  99,
                    "ten":  "HanPhiQuang",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Chính",
@@ -2181,21 +2192,10 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  99,
+                   "rank":  100,
                    "ten":  "KiemMa",
                    "nghe":  "Kiếm",
                    "phai":  "Trung lập",
-                   "cap":  115,
-                   "capNghe":  6,
-                   "trungSinh":  0,
-                   "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  100,
-                   "ten":  "LePhiVu",
-                   "nghe":  "Hàn Bảo Quân",
-                   "phai":  "Chính",
                    "cap":  115,
                    "capNghe":  6,
                    "trungSinh":  0,
