@@ -39,7 +39,7 @@
                       "nghe":  "Cung",
                       "phai":  "Tà",
                       "cap":  160,
-                      "capNghe":  10,
+                      "capNghe":  11,
                       "trungSinh":  2,
                       "online":  true,
                       "thanhTuu":  "160"
@@ -255,17 +255,6 @@
                   },
                   {
                       "rank":  24,
-                      "ten":  "cafe0",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  152,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "152"
-                  },
-                  {
-                      "rank":  25,
                       "ten":  "mink1",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
@@ -276,7 +265,7 @@
                       "thanhTuu":  "152"
                   },
                   {
-                      "rank":  26,
+                      "rank":  25,
                       "ten":  "mink2",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
@@ -284,6 +273,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "152"
+                  },
+                  {
+                      "rank":  26,
+                      "ten":  "cafe0",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
+                      "cap":  152,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "152"
                   },
                   {
@@ -1119,7 +1119,7 @@
                    "nghe":  "Cung",
                    "phai":  "Tà",
                    "cap":  160,
-                   "capNghe":  10,
+                   "capNghe":  11,
                    "trungSinh":  2,
                    "online":  true,
                    "thanhTuu":  "4197400"
