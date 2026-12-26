@@ -313,11 +313,11 @@
                       "ten":  "BaVuong",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  150,
+                      "cap":  151,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "150"
+                      "thanhTuu":  "151"
                   },
                   {
                       "rank":  30,
@@ -797,11 +797,11 @@
                       "ten":  "AAA003",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
-                      "cap":  123,
+                      "cap":  124,
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "123"
+                      "thanhTuu":  "124"
                   },
                   {
                       "rank":  74,
@@ -1239,7 +1239,7 @@
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
-                   "cap":  150,
+                   "cap":  151,
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
@@ -1929,6 +1929,17 @@
                },
                {
                    "rank":  76,
+                   "ten":  "AAA003",
+                   "nghe":  "Hàn Bảo Quân",
+                   "phai":  "Tà",
+                   "cap":  124,
+                   "capNghe":  6,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  77,
                    "ten":  "August",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1939,7 +1950,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  77,
+                   "rank":  78,
                    "ten":  "September",
                    "nghe":  "Đao",
                    "phai":  "Trung lập",
@@ -1950,7 +1961,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  78,
+                   "rank":  79,
                    "ten":  "AAA001",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
@@ -1961,19 +1972,8 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  79,
-                   "ten":  "AAA002",
-                   "nghe":  "Hàn Bảo Quân",
-                   "phai":  "Tà",
-                   "cap":  123,
-                   "capNghe":  6,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30000"
-               },
-               {
                    "rank":  80,
-                   "ten":  "AAA003",
+                   "ten":  "AAA002",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
                    "cap":  123,
