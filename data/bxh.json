@@ -288,8 +288,8 @@
                   },
                   {
                       "rank":  27,
-                      "ten":  "mink2",
-                      "nghe":  "Hàn Bảo Quân",
+                      "ten":  "mink1",
+                      "nghe":  "Đại phu",
                       "phai":  "Tà",
                       "cap":  151,
                       "capNghe":  10,
@@ -299,8 +299,8 @@
                   },
                   {
                       "rank":  28,
-                      "ten":  "mink1",
-                      "nghe":  "Đại phu",
+                      "ten":  "mink2",
+                      "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
                       "cap":  151,
                       "capNghe":  10,
@@ -830,11 +830,11 @@
                       "ten":  "AAA004",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
-                      "cap":  120,
+                      "cap":  121,
                       "capNghe":  6,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "120"
+                      "thanhTuu":  "121"
                   },
                   {
                       "rank":  77,
@@ -1984,6 +1984,17 @@
                },
                {
                    "rank":  81,
+                   "ten":  "AAA004",
+                   "nghe":  "Hàn Bảo Quân",
+                   "phai":  "Tà",
+                   "cap":  121,
+                   "capNghe":  6,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  82,
                    "ten":  "00000",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Trung lập",
@@ -1994,7 +2005,7 @@
                    "thanhTuu":  "30000"
                },
                {
-                   "rank":  82,
+                   "rank":  83,
                    "ten":  "000000",
                    "nghe":  "Đao",
                    "phai":  "Trung lập",
@@ -2002,17 +2013,6 @@
                    "capNghe":  7,
                    "trungSinh":  0,
                    "online":  false,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  83,
-                   "ten":  "AAA004",
-                   "nghe":  "Hàn Bảo Quân",
-                   "phai":  "Tà",
-                   "cap":  120,
-                   "capNghe":  6,
-                   "trungSinh":  0,
-                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
