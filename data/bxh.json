@@ -288,6 +288,17 @@
                   },
                   {
                       "rank":  27,
+                      "ten":  "BaVuong",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  151,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "151"
+                  },
+                  {
+                      "rank":  28,
                       "ten":  "mink1",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
@@ -298,20 +309,9 @@
                       "thanhTuu":  "151"
                   },
                   {
-                      "rank":  28,
+                      "rank":  29,
                       "ten":  "mink2",
                       "nghe":  "Hàn Bảo Quân",
-                      "phai":  "Tà",
-                      "cap":  151,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
-                      "thanhTuu":  "151"
-                  },
-                  {
-                      "rank":  29,
-                      "ten":  "BaVuong",
-                      "nghe":  "Quyền sư",
                       "phai":  "Tà",
                       "cap":  151,
                       "capNghe":  10,
@@ -588,11 +588,11 @@
                       "ten":  "VuongSoNhien",
                       "nghe":  "Cung",
                       "phai":  "Tà",
-                      "cap":  137,
+                      "cap":  138,
                       "capNghe":  8,
                       "trungSinh":  0,
                       "online":  true,
-                      "thanhTuu":  "137"
+                      "thanhTuu":  "138"
                   },
                   {
                       "rank":  55,
@@ -1151,7 +1151,7 @@
                    "ten":  "VuongSoNhien",
                    "nghe":  "Cung",
                    "phai":  "Tà",
-                   "cap":  137,
+                   "cap":  138,
                    "capNghe":  8,
                    "trungSinh":  0,
                    "online":  true,
