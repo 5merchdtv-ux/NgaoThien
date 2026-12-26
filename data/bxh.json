@@ -1302,6 +1302,17 @@
                },
                {
                    "rank":  19,
+                   "ten":  "TuLanh",
+                   "nghe":  "Ninja",
+                   "phai":  "Tà",
+                   "cap":  150,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "150000"
+               },
+               {
+                   "rank":  20,
                    "ten":  "BlackBoy",
                    "nghe":  "Đao",
                    "phai":  "Tà",
@@ -1312,7 +1323,7 @@
                    "thanhTuu":  "150000"
                },
                {
-                   "rank":  20,
+                   "rank":  21,
                    "ten":  "Black",
                    "nghe":  "Thương",
                    "phai":  "Tà",
@@ -1323,7 +1334,7 @@
                    "thanhTuu":  "140000"
                },
                {
-                   "rank":  21,
+                   "rank":  22,
                    "ten":  "ThanY",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
@@ -1334,7 +1345,7 @@
                    "thanhTuu":  "130000"
                },
                {
-                   "rank":  22,
+                   "rank":  23,
                    "ten":  "GirlBlack",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
@@ -1345,7 +1356,7 @@
                    "thanhTuu":  "130000"
                },
                {
-                   "rank":  23,
+                   "rank":  24,
                    "ten":  "GaChoi1",
                    "nghe":  "Kiếm",
                    "phai":  "Chính",
@@ -1356,7 +1367,7 @@
                    "thanhTuu":  "128400"
                },
                {
-                   "rank":  24,
+                   "rank":  25,
                    "ten":  "GaChoi4",
                    "nghe":  "Thần Nữ",
                    "phai":  "Tà",
@@ -1367,7 +1378,7 @@
                    "thanhTuu":  "122000"
                },
                {
-                   "rank":  25,
+                   "rank":  26,
                    "ten":  "HauNghe",
                    "nghe":  "Cung",
                    "phai":  "Tà",
@@ -1376,17 +1387,6 @@
                    "trungSinh":  1,
                    "online":  false,
                    "thanhTuu":  "120000"
-               },
-               {
-                   "rank":  26,
-                   "ten":  "TuLanh",
-                   "nghe":  "Ninja",
-                   "phai":  "Tà",
-                   "cap":  150,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "110000"
                },
                {
                    "rank":  27,
