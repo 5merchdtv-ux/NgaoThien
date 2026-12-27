@@ -244,17 +244,6 @@
                   },
                   {
                       "rank":  23,
-                      "ten":  "taolao3",
-                      "nghe":  "Thần Nữ",
-                      "phai":  "Chính",
-                      "cap":  153,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "153"
-                  },
-                  {
-                      "rank":  24,
                       "ten":  "mink1",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
@@ -262,6 +251,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "153"
+                  },
+                  {
+                      "rank":  24,
+                      "ten":  "taolao3",
+                      "nghe":  "Thần Nữ",
+                      "phai":  "Chính",
+                      "cap":  153,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "153"
                   },
                   {
@@ -324,11 +324,11 @@
                       "ten":  "TuLanh",
                       "nghe":  "Ninja",
                       "phai":  "Tà",
-                      "cap":  150,
+                      "cap":  151,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "150"
+                      "thanhTuu":  "151"
                   },
                   {
                       "rank":  31,
@@ -1338,7 +1338,7 @@
                    "ten":  "TuLanh",
                    "nghe":  "Ninja",
                    "phai":  "Tà",
-                   "cap":  150,
+                   "cap":  151,
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
