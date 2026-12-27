@@ -46,17 +46,6 @@
                   },
                   {
                       "rank":  5,
-                      "ten":  "TieuPhung",
-                      "nghe":  "Đàm Hoa Liên",
-                      "phai":  "Tà",
-                      "cap":  159,
-                      "capNghe":  10,
-                      "trungSinh":  2,
-                      "online":  false,
-                      "thanhTuu":  "159"
-                  },
-                  {
-                      "rank":  6,
                       "ten":  "BanLa",
                       "nghe":  "Đao",
                       "phai":  "Tà",
@@ -64,6 +53,17 @@
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
+                      "thanhTuu":  "159"
+                  },
+                  {
+                      "rank":  6,
+                      "ten":  "TieuPhung",
+                      "nghe":  "Đàm Hoa Liên",
+                      "phai":  "Tà",
+                      "cap":  159,
+                      "capNghe":  10,
+                      "trungSinh":  2,
+                      "online":  false,
                       "thanhTuu":  "159"
                   },
                   {
@@ -236,11 +236,11 @@
                       "ten":  "mink2",
                       "nghe":  "Hàn Bảo Quân",
                       "phai":  "Tà",
-                      "cap":  152,
+                      "cap":  153,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "152"
+                      "thanhTuu":  "153"
                   },
                   {
                       "rank":  23,
@@ -1536,7 +1536,7 @@
                    "ten":  "mink2",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Tà",
-                   "cap":  152,
+                   "cap":  153,
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
