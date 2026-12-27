@@ -481,7 +481,7 @@
                       "cap":  145,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "145"
                   },
                   {
@@ -503,7 +503,7 @@
                       "cap":  143,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "143"
                   },
                   {
@@ -1159,6 +1159,17 @@
                },
                {
                    "rank":  6,
+                   "ten":  "BaVuong",
+                   "nghe":  "Quyền sư",
+                   "phai":  "Tà",
+                   "cap":  155,
+                   "capNghe":  10,
+                   "trungSinh":  1,
+                   "online":  true,
+                   "thanhTuu":  "1041000"
+               },
+               {
+                   "rank":  7,
                    "ten":  "mink",
                    "nghe":  "Cung",
                    "phai":  "Tà",
@@ -1167,17 +1178,6 @@
                    "trungSinh":  1,
                    "online":  true,
                    "thanhTuu":  "902000"
-               },
-               {
-                   "rank":  7,
-                   "ten":  "BaVuong",
-                   "nghe":  "Quyền sư",
-                   "phai":  "Tà",
-                   "cap":  155,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "871000"
                },
                {
                    "rank":  8,
@@ -1495,7 +1495,7 @@
                    "cap":  145,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "60000"
                },
                {
@@ -1682,7 +1682,7 @@
                    "cap":  143,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "30000"
                },
                {
