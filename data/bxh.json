@@ -181,22 +181,22 @@
                       "ten":  "zZzKisszZz",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
-                      "cap":  155,
+                      "cap":  140,
                       "capNghe":  10,
-                      "trungSinh":  1,
+                      "trungSinh":  2,
                       "online":  true,
-                      "thanhTuu":  "155"
+                      "thanhTuu":  "140"
                   },
                   {
                       "rank":  18,
                       "ten":  "BaVuong",
                       "nghe":  "Quyền sư",
                       "phai":  "Tà",
-                      "cap":  154,
+                      "cap":  155,
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
-                      "thanhTuu":  "154"
+                      "thanhTuu":  "155"
                   },
                   {
                       "rank":  19,
@@ -1173,7 +1173,7 @@
                    "ten":  "BaVuong",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
-                   "cap":  154,
+                   "cap":  155,
                    "capNghe":  10,
                    "trungSinh":  1,
                    "online":  true,
@@ -1192,17 +1192,6 @@
                },
                {
                    "rank":  9,
-                   "ten":  "zZzKisszZz",
-                   "nghe":  "Kiếm",
-                   "phai":  "Chính",
-                   "cap":  155,
-                   "capNghe":  10,
-                   "trungSinh":  1,
-                   "online":  true,
-                   "thanhTuu":  "640800"
-               },
-               {
-                   "rank":  10,
                    "ten":  "MayKhau",
                    "nghe":  "Quyền sư",
                    "phai":  "Tà",
@@ -1213,7 +1202,7 @@
                    "thanhTuu":  "639600"
                },
                {
-                   "rank":  11,
+                   "rank":  10,
                    "ten":  "NoiComDien",
                    "nghe":  "Thương",
                    "phai":  "Chính",
@@ -1224,7 +1213,7 @@
                    "thanhTuu":  "621000"
                },
                {
-                   "rank":  12,
+                   "rank":  11,
                    "ten":  "SatVun",
                    "nghe":  "Cung",
                    "phai":  "Chính",
@@ -1233,6 +1222,17 @@
                    "trungSinh":  1,
                    "online":  false,
                    "thanhTuu":  "602800"
+               },
+               {
+                   "rank":  12,
+                   "ten":  "zZzKisszZz",
+                   "nghe":  "Kiếm",
+                   "phai":  "Chính",
+                   "cap":  140,
+                   "capNghe":  10,
+                   "trungSinh":  2,
+                   "online":  true,
+                   "thanhTuu":  "540800"
                },
                {
                    "rank":  13,
