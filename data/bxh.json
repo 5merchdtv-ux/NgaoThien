@@ -8,7 +8,7 @@
                       "cap":  154,
                       "capNghe":  11,
                       "trungSinh":  4,
-                      "online":  true,
+                      "online":  false,
                       "thanhTuu":  "154"
                   },
                   {
@@ -299,17 +299,6 @@
                   },
                   {
                       "rank":  28,
-                      "ten":  "cafe0",
-                      "nghe":  "Đại phu",
-                      "phai":  "Tà",
-                      "cap":  152,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "152"
-                  },
-                  {
-                      "rank":  29,
                       "ten":  "VuongSoNhien",
                       "nghe":  "Cung",
                       "phai":  "Tà",
@@ -317,6 +306,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "152"
+                  },
+                  {
+                      "rank":  29,
+                      "ten":  "cafe0",
+                      "nghe":  "Đại phu",
+                      "phai":  "Tà",
+                      "cap":  152,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "152"
                   },
                   {
@@ -1121,7 +1121,7 @@
                    "cap":  154,
                    "capNghe":  11,
                    "trungSinh":  4,
-                   "online":  true,
+                   "online":  false,
                    "thanhTuu":  "5264358"
                },
                {
