@@ -203,11 +203,11 @@
                       "ten":  "MaLong",
                       "nghe":  "Đại phu",
                       "phai":  "Tà",
-                      "cap":  145,
+                      "cap":  146,
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
-                      "thanhTuu":  "145"
+                      "thanhTuu":  "146"
                   },
                   {
                       "rank":  20,
@@ -288,17 +288,6 @@
                   },
                   {
                       "rank":  27,
-                      "ten":  "taolao0",
-                      "nghe":  "Hàn Bảo Quân",
-                      "phai":  "Chính",
-                      "cap":  152,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "152"
-                  },
-                  {
-                      "rank":  28,
                       "ten":  "VuongSoNhien",
                       "nghe":  "Cung",
                       "phai":  "Tà",
@@ -306,6 +295,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "152"
+                  },
+                  {
+                      "rank":  28,
+                      "ten":  "taolao0",
+                      "nghe":  "Hàn Bảo Quân",
+                      "phai":  "Chính",
+                      "cap":  152,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "152"
                   },
                   {
@@ -437,7 +437,7 @@
                       "cap":  146,
                       "capNghe":  9,
                       "trungSinh":  0,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "146"
                   },
                   {
@@ -1297,7 +1297,7 @@
                    "cap":  146,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "210000"
                },
                {
@@ -1687,23 +1687,23 @@
                },
                {
                    "rank":  54,
+                   "ten":  "MaLong",
+                   "nghe":  "Đại phu",
+                   "phai":  "Tà",
+                   "cap":  146,
+                   "capNghe":  10,
+                   "trungSinh":  2,
+                   "online":  true,
+                   "thanhTuu":  "30000"
+               },
+               {
+                   "rank":  55,
                    "ten":  "BuffFree",
                    "nghe":  "Đại phu",
                    "phai":  "Tà",
                    "cap":  145,
                    "capNghe":  9,
                    "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "30000"
-               },
-               {
-                   "rank":  55,
-                   "ten":  "MaLong",
-                   "nghe":  "Đại phu",
-                   "phai":  "Tà",
-                   "cap":  145,
-                   "capNghe":  10,
-                   "trungSinh":  2,
                    "online":  true,
                    "thanhTuu":  "30000"
                },
