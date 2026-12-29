@@ -1,15 +1,15 @@
 {
-    "capNhat":  "2026-12-29T19:52:20+07:00",
+    "capNhat":  "2026-12-29T19:57:21+07:00",
     "kenh":  [
                  {
                      "ten":  "Kênh 1",
-                     "trangThai":  "maintenance",
-                     "ghiChu":  "Đang bảo trì"
+                     "trangThai":  "open",
+                     "ghiChu":  "Hoạt động bình thường"
                  },
                  {
                      "ten":  "Kênh 2",
-                     "trangThai":  "open",
-                     "ghiChu":  "Hoạt động bình thường"
+                     "trangThai":  "maintenance",
+                     "ghiChu":  "Đang bảo trì"
                  }
              ]
 }
