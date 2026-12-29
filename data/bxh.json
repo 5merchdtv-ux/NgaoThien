@@ -214,11 +214,11 @@
                       "ten":  "mink",
                       "nghe":  "Cung",
                       "phai":  "Tà",
-                      "cap":  142,
+                      "cap":  143,
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
-                      "thanhTuu":  "142"
+                      "thanhTuu":  "143"
                   },
                   {
                       "rank":  21,
@@ -321,6 +321,17 @@
                   },
                   {
                       "rank":  30,
+                      "ten":  "VuongSoNhien",
+                      "nghe":  "Cung",
+                      "phai":  "Tà",
+                      "cap":  151,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  true,
+                      "thanhTuu":  "151"
+                  },
+                  {
+                      "rank":  31,
                       "ten":  "TuLanh",
                       "nghe":  "Ninja",
                       "phai":  "Tà",
@@ -331,7 +342,7 @@
                       "thanhTuu":  "151"
                   },
                   {
-                      "rank":  31,
+                      "rank":  32,
                       "ten":  "cafeden",
                       "nghe":  "Đàm Hoa Liên",
                       "phai":  "Chính",
@@ -339,17 +350,6 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  false,
-                      "thanhTuu":  "151"
-                  },
-                  {
-                      "rank":  32,
-                      "ten":  "VuongSoNhien",
-                      "nghe":  "Cung",
-                      "phai":  "Tà",
-                      "cap":  151,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  true,
                       "thanhTuu":  "151"
                   },
                   {
@@ -1272,7 +1272,7 @@
                    "ten":  "mink",
                    "nghe":  "Cung",
                    "phai":  "Tà",
-                   "cap":  142,
+                   "cap":  143,
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
