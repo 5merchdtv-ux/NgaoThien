@@ -52,7 +52,7 @@
                       "cap":  153,
                       "capNghe":  10,
                       "trungSinh":  3,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "153"
                   },
                   {
@@ -1155,7 +1155,7 @@
                    "capNghe":  10,
                    "trungSinh":  2,
                    "online":  true,
-                   "thanhTuu":  "2588500"
+                   "thanhTuu":  "2608500"
                },
                {
                    "rank":  6,
@@ -1220,7 +1220,7 @@
                    "cap":  153,
                    "capNghe":  10,
                    "trungSinh":  3,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "700000"
                },
                {
@@ -1390,6 +1390,17 @@
                },
                {
                    "rank":  27,
+                   "ten":  "hbqhbq",
+                   "nghe":  "Hàn Bảo Quân",
+                   "phai":  "Chính",
+                   "cap":  142,
+                   "capNghe":  9,
+                   "trungSinh":  0,
+                   "online":  true,
+                   "thanhTuu":  "127500"
+               },
+               {
+                   "rank":  28,
                    "ten":  "GaChoi4",
                    "nghe":  "Thần Nữ",
                    "phai":  "Tà",
@@ -1400,7 +1411,7 @@
                    "thanhTuu":  "122000"
                },
                {
-                   "rank":  28,
+                   "rank":  29,
                    "ten":  "GaiMaiDam",
                    "nghe":  "Hàn Bảo Quân",
                    "phai":  "Chính",
@@ -1411,7 +1422,7 @@
                    "thanhTuu":  "107500"
                },
                {
-                   "rank":  29,
+                   "rank":  30,
                    "ten":  "AnhNongDan",
                    "nghe":  "Đại phu",
                    "phai":  "Chính",
@@ -1422,7 +1433,7 @@
                    "thanhTuu":  "104000"
                },
                {
-                   "rank":  30,
+                   "rank":  31,
                    "ten":  "TraiAnChoi",
                    "nghe":  "Đàm Hoa Liên",
                    "phai":  "Chính",
@@ -1431,17 +1442,6 @@
                    "trungSinh":  2,
                    "online":  false,
                    "thanhTuu":  "102000"
-               },
-               {
-                   "rank":  31,
-                   "ten":  "hbqhbq",
-                   "nghe":  "Hàn Bảo Quân",
-                   "phai":  "Chính",
-                   "cap":  142,
-                   "capNghe":  9,
-                   "trungSinh":  0,
-                   "online":  true,
-                   "thanhTuu":  "87500"
                },
                {
                    "rank":  32,
