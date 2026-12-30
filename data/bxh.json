@@ -16,11 +16,11 @@
                       "ten":  "GaiNhaQue",
                       "nghe":  "Cung",
                       "phai":  "Chính",
-                      "cap":  162,
+                      "cap":  163,
                       "capNghe":  11,
                       "trungSinh":  3,
                       "online":  true,
-                      "thanhTuu":  "162"
+                      "thanhTuu":  "163"
                   },
                   {
                       "rank":  3,
@@ -200,17 +200,6 @@
                   },
                   {
                       "rank":  19,
-                      "ten":  "AnhNongDan",
-                      "nghe":  "Đại phu",
-                      "phai":  "Chính",
-                      "cap":  148,
-                      "capNghe":  10,
-                      "trungSinh":  2,
-                      "online":  false,
-                      "thanhTuu":  "148"
-                  },
-                  {
-                      "rank":  20,
                       "ten":  "mink",
                       "nghe":  "Cung",
                       "phai":  "Tà",
@@ -218,6 +207,17 @@
                       "capNghe":  10,
                       "trungSinh":  2,
                       "online":  true,
+                      "thanhTuu":  "148"
+                  },
+                  {
+                      "rank":  20,
+                      "ten":  "AnhNongDan",
+                      "nghe":  "Đại phu",
+                      "phai":  "Chính",
+                      "cap":  148,
+                      "capNghe":  10,
+                      "trungSinh":  2,
+                      "online":  false,
                       "thanhTuu":  "148"
                   },
                   {
@@ -382,7 +382,7 @@
                       "cap":  151,
                       "capNghe":  10,
                       "trungSinh":  1,
-                      "online":  false,
+                      "online":  true,
                       "thanhTuu":  "151"
                   },
                   {
@@ -1129,7 +1129,7 @@
                    "ten":  "GaiNhaQue",
                    "nghe":  "Cung",
                    "phai":  "Chính",
-                   "cap":  162,
+                   "cap":  163,
                    "capNghe":  11,
                    "trungSinh":  3,
                    "online":  true,
@@ -1188,7 +1188,7 @@
                    "capNghe":  10,
                    "trungSinh":  3,
                    "online":  true,
-                   "thanhTuu":  "1460000"
+                   "thanhTuu":  "1610000"
                },
                {
                    "rank":  9,
@@ -1704,7 +1704,7 @@
                    "cap":  151,
                    "capNghe":  10,
                    "trungSinh":  1,
-                   "online":  false,
+                   "online":  true,
                    "thanhTuu":  "30000"
                },
                {
