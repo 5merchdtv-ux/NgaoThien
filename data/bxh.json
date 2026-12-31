@@ -82,11 +82,11 @@
                       "ten":  "HauNghe",
                       "nghe":  "Cung",
                       "phai":  "Tà",
-                      "cap":  143,
+                      "cap":  144,
                       "capNghe":  10,
                       "trungSinh":  3,
                       "online":  true,
-                      "thanhTuu":  "143"
+                      "thanhTuu":  "144"
                   },
                   {
                       "rank":  9,
@@ -299,17 +299,6 @@
                   },
                   {
                       "rank":  28,
-                      "ten":  "taolao1",
-                      "nghe":  "Quyền sư",
-                      "phai":  "Tà",
-                      "cap":  152,
-                      "capNghe":  10,
-                      "trungSinh":  1,
-                      "online":  false,
-                      "thanhTuu":  "152"
-                  },
-                  {
-                      "rank":  29,
                       "ten":  "XeDap",
                       "nghe":  "Kiếm",
                       "phai":  "Chính",
@@ -317,6 +306,17 @@
                       "capNghe":  10,
                       "trungSinh":  1,
                       "online":  true,
+                      "thanhTuu":  "152"
+                  },
+                  {
+                      "rank":  29,
+                      "ten":  "taolao1",
+                      "nghe":  "Quyền sư",
+                      "phai":  "Tà",
+                      "cap":  152,
+                      "capNghe":  10,
+                      "trungSinh":  1,
+                      "online":  false,
                       "thanhTuu":  "152"
                   },
                   {
@@ -1305,7 +1305,7 @@
                    "ten":  "HauNghe",
                    "nghe":  "Cung",
                    "phai":  "Tà",
-                   "cap":  143,
+                   "cap":  144,
                    "capNghe":  10,
                    "trungSinh":  3,
                    "online":  true,
